@@ -117,8 +117,12 @@ h2 { margin: 0; font-size: clamp(28px, 4vw, 43px); letter-spacing: -0.06em; line
 .source-heading, .source-actions { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .source-heading { margin-bottom: 12px; }
 .source-icon { display: grid; place-items: center; flex: 0 0 34px; height: 34px; border-radius: 8px; background: #253a2b; color: var(--accent); font-size: 25px; line-height: 1; }
-.source-name { flex: 1; overflow-wrap: anywhere; font-size: 16px; font-weight: 700; }
+.source-identity { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.source-name { font-size: 16px; font-weight: 700; }
 .source-name:hover { text-decoration: underline; text-underline-offset: 4px; }
+.source-credit { margin: 3px 0 0; color: var(--muted); font-size: 12px; line-height: 1.4; }
+.source-credit a { text-decoration: underline; text-underline-offset: 3px; }
+.source-credit a:hover { color: var(--accent); }
 .source-open { display: grid; place-items: center; width: 36px; height: 36px; color: var(--muted); border-radius: 6px; }
 .source-open:hover { background: #293c30; color: var(--accent); }
 .source-actions { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 3px; }
@@ -165,6 +169,7 @@ h2 { margin: 0; font-size: clamp(28px, 4vw, 43px); letter-spacing: -0.06em; line
 .tweak-entry { border-top: 1px solid var(--border); padding: 8px 3px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .tweak-name { flex: 1 1 55%; min-width: 0; overflow-wrap: anywhere; font-size: 14px; }
 .tweak-meta { color: var(--muted); font: 11px/1.5 var(--mono); overflow-wrap: anywhere; }
+.tweak-byline { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
 .tweak-note { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
 .manifest-link { display: inline-flex; align-items: center; min-height: 40px; color: var(--accent); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
 .empty { padding: 24px; border: 1px dashed var(--border); border-radius: 12px; color: var(--muted); }

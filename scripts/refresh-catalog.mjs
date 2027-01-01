@@ -8,6 +8,15 @@ const previous = JSON.parse(previousText);
 const sources = [...new Set([...readme.matchAll(/^### \[[^\]\r\n]+\]\((https:\/\/[^\s)]+)\)\r?$/gm)]
   .map((match) => match[1]))];
 
+// These custom-domain publishers identify themselves on their source site or in its manifest.
+const publisherCredits = new Map([
+  ["https://jinsb.mommy.wiki/", "Skylo"],
+  ["https://repo.ya-ebal.mom/", "Lumid-Off"],
+  ["https://jinsb.killed.wtf/", "killed.wtf"],
+  ["https://dangdi.dev/jinsb/", "YangJiiii"],
+  ["https://licht.dev/jinsb/", "Licht"],
+]);
+
 if (sources.length === 0) throw new Error("No source URLs found in README.md.");
 
 function isSameOrigin(candidate, source) {
@@ -19,6 +28,25 @@ function clean(value, limit) {
   return typeof value === "string"
     ? value.replace(/[\s\u0000-\u001f\u007f]+/g, " ").trim().slice(0, limit)
     : "";
+}
+
+function authorName(value) {
+  const raw = typeof value === "string" ? value : value?.name;
+  if (typeof raw !== "string") return "";
+  const name = clean(raw.replace(/<?[\w.+-]+@[\w.-]+\.[a-z]{2,}>?/gi, ""), 160);
+  return /^(?:me|local|unknown|n\/a)$/i.test(name) ? "" : name;
+}
+
+function getCredit(source, manifest) {
+  const publisher = authorName(manifest.maintainer) || authorName(manifest.author)
+    || publisherCredits.get(source.href);
+  if (publisher) return { publisher };
+
+  const pagesOwner = source.hostname.match(/^([a-z\d-]+)\.github\.io$/i)?.[1];
+  const rawOwner = source.hostname === "raw.githubusercontent.com"
+    ? source.pathname.split("/")[1] : "";
+  const github = pagesOwner || rawOwner;
+  return github && /^[a-z\d][a-z\d-]{0,38}$/i.test(github) ? { github } : undefined;
 }
 
 async function readManifest(candidate, source) {
@@ -71,10 +99,11 @@ async function refreshSource(url) {
         if (!name) throw new Error("Manifest has a package without a name.");
         const version = clean(String(item.version ?? ""), 50);
         const section = clean(item.section, 100);
+        const author = authorName(item.author);
         const note = notes.get(JSON.stringify([name, version]));
-        return { name, version, section, ...(note && { note }) };
+        return { name, version, section, ...(author && { author }), ...(note && { note }) };
       });
-      return { manifest: candidate, packages };
+      return { manifest: candidate, credit: getCredit(source, data), packages };
     } catch {
       // Try the other same-origin manifest addresses before falling back to the saved catalog.
     }
@@ -93,9 +122,10 @@ const entries = sources.map((url, index) => [url, results[index]]).filter(([, en
 if (entries.length === 0) throw new Error("No source catalogs could be refreshed or recovered.");
 
 // Keep one package per line so additions and version changes are easy to review in Git.
-const serialized = entries.map(([url, { manifest, packages }]) => [
+const serialized = entries.map(([url, { manifest, credit, packages }]) => [
   "  " + JSON.stringify(url) + ": {",
-  '    "manifest": ' + JSON.stringify(manifest) + ",",
+  '    "manifest": ' + JSON.stringify(manifest) + ",\n",
+  credit ? '    "credit": ' + JSON.stringify(credit) + ",\n" : "",
   '    "packages": [' + (packages.length ? "\n" : ""),
   packages.map((item) => "      " + JSON.stringify(item)).join(",\n"),
   (packages.length ? "\n    " : "") + "]\n  }",

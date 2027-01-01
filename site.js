@@ -13,6 +13,9 @@ const messages = {
     details: "Chi tiết",
     tweaks: (total) => total + " tweak",
     catalogNote: "Danh sách từ manifest của nguồn.",
+    publisher: "Người duy trì",
+    github: "Tài khoản GitHub",
+    author: "Tác giả",
     noCatalog: "Chưa có danh mục tweak cho nguồn này.",
     manifest: "Mở manifest gốc ↗",
     openSource: "Mở nguồn gốc ↗",
@@ -39,6 +42,9 @@ const messages = {
     details: "Details",
     tweaks: (total) => total + (total === 1 ? " tweak" : " tweaks"),
     catalogNote: "Package list from the source manifest.",
+    publisher: "Maintained by",
+    github: "GitHub account",
+    author: "By",
     noCatalog: "This source does not have a package list here yet.",
     manifest: "View original manifest ↗",
     openSource: "Open source ↗",
@@ -105,6 +111,17 @@ function createCard({ name, url }, number, text) {
 
   const details = card.querySelector(".source-details");
   const entry = catalog[url];
+  const credit = card.querySelector(".source-credit");
+  if (entry?.credit?.publisher) {
+    credit.textContent = text.publisher + " · " + entry.credit.publisher;
+    credit.hidden = false;
+  } else if (entry?.credit?.github) {
+    const profile = document.createElement("a");
+    profile.href = "https://github.com/" + encodeURIComponent(entry.credit.github);
+    profile.textContent = entry.credit.github;
+    credit.append(text.github + " · ", profile);
+    credit.hidden = false;
+  }
   const label = card.querySelector(".details-label");
   label.textContent = text.details;
   const sourceContext = document.createElement("span");
@@ -157,6 +174,12 @@ function renderDetails(body, entry, name, url, text, displayLanguage) {
       metadata.className = "tweak-meta";
       metadata.textContent = [tweak.section, tweak.version].filter(Boolean).join(" · ");
       row.append(title, metadata);
+      if (tweak.author) {
+        const byline = document.createElement("p");
+        byline.className = "tweak-byline";
+        byline.textContent = text.author + " · " + tweak.author;
+        row.append(byline);
+      }
       const description = tweak.note?.[displayLanguage];
       if (description) {
         const paragraph = document.createElement("p");
