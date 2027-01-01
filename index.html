@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1210">
+  <meta name="description" content="Danh mục nguồn tweak cho jinsb, có tìm kiếm và sao chép URL.">
+  <title>jinsb sources</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="./" aria-label="jinsb sources"><span class="brand-mark" aria-hidden="true">⌘</span> jinsb<span class="brand-secondary">/sources</span></a>
+      <div class="top-actions">
+        <div class="languages" id="languages" role="group" aria-label="Ngôn ngữ">
+          <button type="button" lang="vi" data-lang="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button>
+          <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <a class="github" href="https://github.com/wuaan204/jinsb-sources">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <h1 id="title"><span data-text="heroLead">Nguồn tweak</span><br><em data-text="heroAccent">cho jinsb.</em></h1>
+        <p data-text="intro">Tìm source, sao chép link và thêm vào jinsb.</p>
+        <a class="hero-link" href="#directory"><span data-text="browse">Xem danh sách</span><span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        <span class="orbit orbit-three"></span><span class="orbit-dot"></span>
+        <span class="plate plate-back"></span><span class="plate plate-middle"></span>
+        <span class="plate plate-front"><b>&gt;_</b><i></i><i></i><i></i></span>
+      </div>
+    </section>
+    <section class="directory" id="directory" aria-labelledby="directory-title">
+      <div class="directory-heading">
+        <div>
+          <h2 id="directory-title" data-text="directory">Danh sách nguồn</h2>
+          <p id="count" role="status">Đang tải danh sách…</p>
+        </div>
+        <label class="search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="visually-hidden" data-text="search">Tìm tên nguồn hoặc URL</span>
+          <input id="search" type="search" placeholder="Tìm tên nguồn hoặc URL" autocomplete="off" disabled>
+        </label>
+      </div>
+      <ul class="source-grid" id="sources"></ul>
+      <p class="empty" id="empty" hidden></p>
+      <div id="notification" class="notification" role="status"></div>
+      <noscript><p class="empty">Mở danh sách trên <a href="https://github.com/wuaan204/jinsb-sources#readme">GitHub</a>.</p></noscript>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <span>jinsb/sources</span>
+    <a href="https://github.com/wuaan204/jinsb-sources">GitHub ↗</a>
+  </footer>
+  <template id="source-template">
+    <li class="source-card">
+      <div class="source-heading">
+        <span class="source-icon" aria-hidden="true">⌁</span>
+        <a class="source-name"></a>
+        <a class="source-open" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="source-actions">
+        <input class="source-url" type="text" readonly spellcheck="false">
+        <button class="copy" type="button" command="--copy"><span class="copy-icon" aria-hidden="true"></span><span class="copy-label"></span></button>
+      </div>
+    </li>
+  </template>
+</body>
+</html>

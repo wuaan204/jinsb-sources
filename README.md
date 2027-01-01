@@ -1,6 +1,6 @@
 # Nguồn tweak cho jinsb
 
-**Tiếng Việt** · [English](README.en.md)
+**Tiếng Việt** · [English](README.en.md) · [Mở trang web](https://wuaan204.github.io/jinsb-sources/)
 
 Tổng hợp 25 nguồn tweak cho jinsb để anh em trải nghiệm và vọc vạch.
 

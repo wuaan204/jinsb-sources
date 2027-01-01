@@ -1,6 +1,6 @@
 # Jinsb tweak sources
 
-[Tiếng Việt](README.md) · **English**
+[Tiếng Việt](README.md) · **English** · [Open the website](https://wuaan204.github.io/jinsb-sources/)
 
 A collection of 25 tweak sources for jinsb.
 
