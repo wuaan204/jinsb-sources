@@ -8,8 +8,8 @@
   <title>jinsb sources</title>
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
-  <link rel="stylesheet" href="./styles.css?v=compact-1">
-  <script src="./site.js?v=credits-1" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=tweak-search-1">
+  <script src="./site.js?v=tweak-search-1" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -46,10 +46,14 @@
         </div>
         <label class="search">
           <span class="search-icon" aria-hidden="true"></span>
-          <span class="visually-hidden" data-text="search">Tìm tên nguồn hoặc URL</span>
-          <input id="search" type="search" placeholder="Tìm tên nguồn hoặc URL" autocomplete="off" disabled>
+          <span class="visually-hidden" data-text="search">Tìm tweak, nguồn hoặc URL</span>
+          <input id="search" type="search" placeholder="Tìm tweak, nguồn hoặc URL" autocomplete="off" disabled>
         </label>
       </div>
+      <section class="tweak-results" id="tweak-results" aria-labelledby="tweak-results-title" hidden>
+        <h3 id="tweak-results-title" data-text="tweakResults">Tweak tìm thấy</h3>
+        <ul class="tweak-result-list" id="tweak-result-list"></ul>
+      </section>
       <ul class="source-grid" id="sources"></ul>
       <p class="empty" id="empty" hidden></p>
       <div id="notification" class="notification" role="status"></div>
@@ -60,6 +64,15 @@
     <span>jinsb/sources</span>
     <a href="https://github.com/wuaan204/jinsb-sources">GitHub ↗</a>
   </footer>
+  <template id="tweak-result-template">
+    <li class="tweak-result">
+      <div class="tweak-result-title">
+        <strong class="tweak-result-name"></strong>
+        <span class="tweak-result-version"></span>
+      </div>
+      <button class="tweak-result-source" type="button"></button>
+    </li>
+  </template>
   <template id="source-template">
     <li class="source-card">
       <div class="source-heading">
