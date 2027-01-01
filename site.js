@@ -390,10 +390,12 @@ async function copyUrl(button, field) {
 }
 
 async function loadSources() {
+  const revision = document.documentElement.dataset.catalogRevision;
+  const query = revision && revision !== "local" ? "?v=" + encodeURIComponent(revision) : "";
   try {
     const [response, metadata] = await Promise.all([
-      fetch("./README.md"),
-      fetch("./catalog.json")
+      fetch("./README.md" + query, { cache: "no-cache" }),
+      fetch("./catalog.json" + query, { cache: "no-cache" })
         .then((catalogResponse) => catalogResponse.ok ? catalogResponse.json() : {})
         .catch(() => ({})),
     ]);
