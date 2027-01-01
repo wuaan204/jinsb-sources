@@ -1,7 +1,5 @@
 {
-  "https://loberjailed.github.io/Lober26-Source/stable.json": {
-    "manifest": "https://loberjailed.github.io/Lober26-Source/stable.json",
-    "packages": [
+  "https://loberjailed.github.io/Lober26-Source/stable.json": {    "manifest": "https://loberjailed.github.io/Lober26-Source/stable.json",    "packages": [
       {"name":"DuoBar Ring","version":"1.1.0","section":"Status Bar"},
       {"name":"DuoBar Capsule","version":"1.1.0","section":"Status Bar"},
       {"name":"2nd Clock Fix","version":"1.0.0","section":"Status Bar"},
@@ -9,9 +7,7 @@
       {"name":"AniTime","version":"0.1.3","section":"Lock Screen"}
     ]
   },
-  "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json": {    "manifest": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",    "packages": [
       {"name":"ArcDock","version":"1.15","section":"Dock"},
       {"name":"DockMotion","version":"1.0","section":"Dock","note":{"vi":"Thêm hiệu ứng lắc, nảy hoặc nhấp nhô cho Dock.","en":"Adds a wobble, bounce, or pulse effect to the Dock."}},
       {"name":"MilkyWay Pro","version":"1.2","section":"Multitasking"},
@@ -20,47 +16,35 @@
       {"name":"SwitcherStyle","version":"1.3","section":"Multitasking"}
     ]
   },
-  "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json": {    "manifest": "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json",    "packages": [
       {"name":"Anime Clock","version":"4.3.0","section":"Clock"}
     ]
   },
-  "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json": {    "manifest": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",    "packages": [
       {"name":"NoIslandActivities 🏝️","version":"1.0.5","section":"System"},
       {"name":"NoTodayView 📅","version":"1.0.5","section":"Home Screen"},
       {"name":"AppData","version":"1.2.7","section":"Utilities"},
       {"name":"CraneLite","version":"1.0.13","section":"Utilities"}
     ]
   },
-  "https://xnucade.github.io/springboard-accents/": {
-    "manifest": "https://xnucade.github.io/springboard-accents/repo.json",
-    "packages": [
+  "https://xnucade.github.io/springboard-accents/": {    "manifest": "https://xnucade.github.io/springboard-accents/repo.json",    "packages": [
       {"name":"Badge Tint","version":"0.2.1","section":"Home Screen","note":{"vi":"Đổi màu nền của huy hiệu thông báo trên màn hình chính.","en":"Recolors app notification badges on the Home Screen."}},
       {"name":"Low Battery Clock","version":"0.1.1","section":"Status Bar","note":{"vi":"Đồng hồ trên thanh trạng thái chuyển vàng hổ phách khi pin yếu.","en":"Shows the status-bar clock in amber when the battery is low."}},
       {"name":"Quiet Bar","version":"0.1.1","section":"Status Bar","note":{"vi":"Làm mờ biểu tượng sóng di động và Wi-Fi.","en":"Makes the cellular and Wi-Fi indicators less prominent."}}
     ]
   },
-  "https://jinsb.mommy.wiki/": {
-    "manifest": "https://jinsb.mommy.wiki/repo.json",
-    "packages": [
+  "https://jinsb.mommy.wiki/": {    "manifest": "https://jinsb.mommy.wiki/repo.json",    "packages": [
       {"name":"Atria Lite","version":"0.4","section":"Home Screen"},
       {"name":"BatteryBuddy","version":"0.2","section":"Status Bar"},
       {"name":"Lunajin","version":"0.2","section":"Lock Screen"},
       {"name":"Shimeji","version":"0.12","section":"Home Screen"}
     ]
   },
-  "https://raze-ux.github.io/dynamic/": {
-    "manifest": "https://raze-ux.github.io/dynamic/repo.json",
-    "packages": [
+  "https://raze-ux.github.io/dynamic/": {    "manifest": "https://raze-ux.github.io/dynamic/repo.json",    "packages": [
       {"name":"Island Topo","version":"2.6","section":"Island"}
     ]
   },
-  "https://jond-ie.github.io/jinsb-repo/": {
-    "manifest": "https://jond-ie.github.io/jinsb-repo/repo.json",
-    "packages": [
+  "https://jond-ie.github.io/jinsb-repo/": {    "manifest": "https://jond-ie.github.io/jinsb-repo/repo.json",    "packages": [
       {"name":"AppData","version":"1.1.1","section":"Home Screen"},
       {"name":"Bounce It!","version":"1.0.1","section":"Home Screen"},
       {"name":"CleanLock","version":"1.1.1","section":"Lock Screen"},
@@ -78,9 +62,7 @@
       {"name":"dotto+","version":"1.2.0","section":"Home Screen"}
     ]
   },
-  "https://repo.ya-ebal.mom/": {
-    "manifest": "https://repo.ya-ebal.mom/repo.json",
-    "packages": [
+  "https://repo.ya-ebal.mom/": {    "manifest": "https://repo.ya-ebal.mom/repo.json",    "packages": [
       {"name":"FlexClock","version":"0.3","section":"Lock Screen"},
       {"name":"Glass Island","version":"0.8","section":"SpringBoard"},
       {"name":"Gravity","version":"0.2","section":"SpringBoard"},
@@ -92,31 +74,23 @@
       {"name":"iPad Dock","version":"0.3","section":"SpringBoard"}
     ]
   },
-  "https://repo.rin.pink/jinsb/": {
-    "manifest": "https://repo.rin.pink/jinsb/repo.json",
-    "packages": [
+  "https://repo.rin.pink/jinsb/": {    "manifest": "https://repo.rin.pink/jinsb/repo.json",    "packages": [
       {"name":"BatteryGIF","version":"1.0.0","section":"Status bar"}
     ]
   },
-  "https://jinsb.killed.wtf/": {
-    "manifest": "https://jinsb.killed.wtf/",
-    "packages": [
+  "https://jinsb.killed.wtf/": {    "manifest": "https://jinsb.killed.wtf/",    "packages": [
       {"name":"Gravity","version":"1.0.35","section":"Home Screen"},
       {"name":"BrowserRedirect","version":"1.1.2","section":"Browser"}
     ]
   },
-  "https://jayybg.github.io/jinsb-cooltweaks/": {
-    "manifest": "https://jayybg.github.io/jinsb-cooltweaks/repo.json",
-    "packages": [
+  "https://jayybg.github.io/jinsb-cooltweaks/": {    "manifest": "https://jayybg.github.io/jinsb-cooltweaks/repo.json",    "packages": [
       {"name":"Edge Glow","version":"1.0","section":"System"},
       {"name":"LockHTML Reborn","version":"1.3","section":"Lock Screen"},
       {"name":"VideoLockscreen","version":"1.8","section":"Lock Screen"},
       {"name":"Volume Bar","version":"1.0","section":"System"}
     ]
   },
-  "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json": {    "manifest": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",    "packages": [
       {"name":"ColorBadge","version":"1.3.2","section":"Écran d'accueil · Home Screen"},
       {"name":"BatteryBar","version":"1.1.6","section":"Barre d'accueil · Home bar"},
       {"name":"Bonne année 2027 🎆","version":"1.0","section":"🎉 Bonne année 2027 🎉"},
@@ -130,70 +104,53 @@
       {"name":"test thème","version":"1.1.3","section":"Écran d'accueil · Home Screen"}
     ]
   },
-  "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json": {    "manifest": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json",    "packages": [
       {"name":"DockPlus","version":"1.0.1","section":"Dock"},
       {"name":"LockIcon","version":"1.3","section":"Lock Screen"},
       {"name":"LockLyrics (beta)","version":"0.9","section":"Lock Screen"}
     ]
   },
-  "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main": {
-    "manifest": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main": {    "manifest": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",    "packages": [
       {"name":"BS Activador","version":"1.5.3","section":"System"},
       {"name":"AppData Panel","version":"1.0.0","section":"Home Screen"},
       {"name":"Atajos en silencio","version":"1.0.0","section":"Notifications"},
       {"name":"BSQuickCC","version":"1.0.0","section":"System"},
       {"name":"Captura silenciosa","version":"1.0.0","section":"System"},
       {"name":"Cerrar todo","version":"1.0.1","section":"System"},
-      {"name":"Scroll automático","version":"2.3.0","section":"System"}
+      {"name":"Scroll automático","version":"2.3.0","section":"System"},
+      {"name":"BS Sin Aviso de Pegar","version":"1.0.0","section":"System"}
     ]
   },
-  "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json": {    "manifest": "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json",    "packages": [
       {"name":"Solo Việt • Duo","version":"0.3.10","section":"Màn hình chính"}
     ]
   },
-  "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/": {
-    "manifest": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/": {    "manifest": "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/repo.json",    "packages": [
       {"name":"iOS 18 Control Center","version":"1.6.5","section":"Control Center"},
       {"name":"Dock Frosted Blur","version":"1.0.8","section":"Dock"},
       {"name":"App Library Frosted Blur","version":"1.0.5","section":"App Library"}
     ]
   },
-  "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json": {    "manifest": "https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json",    "packages": [
       {"name":"0xBadge","version":"1.1.1","section":"Home Screen"},
       {"name":"0xClip","version":"1.2","section":"System"},
       {"name":"0xLunar","version":"1.2.3","section":"Status Bar"}
     ]
   },
-  "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/": {
-    "manifest": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",
-    "packages": [
-      {"name":"GlassBadge","version":"1.4","section":"Utilities"}
+  "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/": {    "manifest": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",    "packages": [
+      {"name":"GlassBadge","version":"1.5","section":"Utilities"}
     ]
   },
-  "https://raw.githubusercontent.com/elixss/jinsb-source/main/public": {
-    "manifest": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/elixss/jinsb-source/main/public": {    "manifest": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json",    "packages": [
       {"name":"CameraClick","version":"1.0","section":"Buttons"},
       {"name":"DuoLeft","version":"1.4","section":"iPhone Duo"}
     ]
   },
-  "https://dangdi.dev/jinsb/": {
-    "manifest": "https://dangdi.dev/jinsb/repo.json",
-    "packages": [
+  "https://dangdi.dev/jinsb/": {    "manifest": "https://dangdi.dev/jinsb/repo.json",    "packages": [
       {"name":"Notisland","version":"1.0","section":"System","note":{"vi":"Hiển thị thông báo ngay trong Dynamic Island. Chạm để mở thông báo.","en":"Shows notifications in Dynamic Island and lets you tap to open them."}}
     ]
   },
-  "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json": {    "manifest": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",    "packages": [
       {"name":"Sửa đồng hồ 2nd 2nd Clock Fix · 2nd 时钟修复","version":"1.0.0","section":"Thanh trạng thái"},
       {"name":"Âm lịch trạng thái 2nd Plus · 状态栏日期农历","version":"1.3.0-zh1","section":"Thanh trạng thái"},
       {"name":"Trang giới thiệu AboutCustomizer · 关于页面美化","version":"1.2-zh1","section":"Ứng dụng"},
@@ -229,7 +186,7 @@
       {"name":"Ẩn huy hiệu kính Badge Hider · 隐藏/玻璃角标","version":"1.2-zh1","section":"Màn hình chính"},
       {"name":"Màu huy hiệu thông báo Badge Tint · 角标着色","version":"0.2.1","section":"Màn hình chính"},
       {"name":"Đặc điểm của dấu góc BadgeWords · 角标文字化","version":"1.0-zh1","section":"Màn hình chính"},
-      {"name":"Màu huy hiệu theo app ColorBadge · 角标配色","version":"1.2.3","section":"Màn hình chính"},
+      {"name":"Màu huy hiệu theo app ColorBadge · 角标配色","version":"1.3.2-zh1","section":"Màn hình chính"},
       {"name":"Kiểu pin iOS 26 Battery26 iOS 26 · 电池样式","version":"2.1-zh1","section":"Thanh trạng thái"},
       {"name":"BatteryBuddy BatteryBuddy · 电量助手","version":"0.2","section":"Thanh trạng thái"},
       {"name":"BatteryBuddy (đảo màu) BatteryBuddy Inv · 电池反色","version":"0.3-zh1","section":"Thanh trạng thái"},
@@ -245,10 +202,12 @@
       {"name":"Blued X: bỏ QC + GPS Blued X · 去广告+虚拟定位","version":"3.10","section":"Ứng dụng"},
       {"name":"Lưới thư mục nâng cao Bolders Reborn · 文件夹网格增强","version":"1.0-zh1","section":"Màn hình chính"},
       {"name":"Thư mục lớn BoldersReborn · 大文件夹重生","version":"1.0-zh1","section":"Màn hình chính"},
+      {"name":"Chúc mừng năm 2027 Happy New Year 2027 · 2027 新年快乐","version":"1.0","section":"Giải trí"},
       {"name":"Bounce It! Bounce It! · 图标弹跳","version":"1.0.1","section":"Màn hình chính"},
-      {"name":"Control Center iOS 18 iOS 18 Control Center · 控制中心","version":"1.6.5-zh1","section":"Trung tâm điều khiển"},
+      {"name":"Control Center iOS 18 iOS 18 Control Center · 控制中心","version":"1.7.10","section":"Trung tâm điều khiển"},
       {"name":"Module Control Center CCEnhancer · 控制中心模块美化","version":"1.0-zh1","section":"Trung tâm điều khiển"},
       {"name":"Bo góc Control Center CCSquircle · 控制中心方圆角","version":"1.0-zh1","section":"Trung tâm điều khiển"},
+      {"name":"Hiệu ứng mở khoá CRT CRT Unlock · 解锁转场 · CRT","version":"0.1.0-zh1","section":"Màn hình khoá"},
       {"name":"Phím điều khiển camera CameraClick · 相机控制按键","version":"1.0-zh1","section":"Cử chỉ"},
       {"name":"Bấm 3 lần phím camera CameraClick · 相机按键三击","version":"1.0.0-zh1","section":"Cử chỉ"},
       {"name":"Phím camera CameraClick · 相机键连按动作","version":"1.3-zh1","section":"Cử chỉ"},
@@ -328,6 +287,7 @@
       {"name":"Tắt hiệu ứng bay icon No Icon Fly-In · 取消图标飞入","version":"1.0.0","section":"SpringBoard"},
       {"name":"Tuỳ chỉnh Dock Dock · Dock 定制","version":"1.2-zh1","section":"Dock"},
       {"name":"Độ trong suốt DockAlpha Dock · 透明度","version":"1.1-zh1","section":"Dock"},
+      {"name":"Dock nhảy thông báo DockBounce · Dock 图标跳动","version":"1.1-zh1","section":"Dock"},
       {"name":"Chỉnh nền Dock DockCustomizer Dock · 背景调节","version":"1.0-zh1","section":"Dock"},
       {"name":"Mờ nền Dock DockFade · Dock 背景淡化","version":"1.0-zh1","section":"Dock"},
       {"name":"Làm mờ Dock Dock Frosted Blur · Dock 毛玻璃","version":"1.0.8","section":"Dock"},
@@ -352,6 +312,7 @@
       {"name":"Màn hình chính Duo Home · 主屏幕","version":"1.1-zh1","section":"Dock"},
       {"name":"Hiệu ứng mở rộng Duo Duo Unfold · Duo 展开动画","version":"1.0.0-zh1","section":"Giao diện"},
       {"name":"Dynamic Island Dynamic Island · 灵动岛","version":"1.0-zh1","section":"Thanh trạng thái"},
+      {"name":"Nguồn ảnh đảo thông minh DI Image Credits · 灵动岛图片出处","version":"1.0.2-zh1","section":"Thanh trạng thái"},
       {"name":"Hình ảnh tùy chỉnh đảo thông minh DI Custom Photo · 灵动岛自定义图片","version":"1.1.1-zh1","section":"Thanh trạng thái"},
       {"name":"Hình ảnh Đảo thông minh Doremon DI Doraemon · 灵动岛 哆啦A梦","version":"1.0.0-zh1","section":"Thanh trạng thái"},
       {"name":"Dynamic Island trong DI Liquid Glass · 灵动岛去黑底","version":"1.4","section":"Dynamic Island"},
@@ -379,6 +340,7 @@
       {"name":"Floating Dock Floating Dock · 悬浮 Dock","version":"1.1.0","section":"Màn hình chính"},
       {"name":"Chỉnh tốc độ hiệu ứng Fluidity · 动画速度调节","version":"1.4-zh1","section":"Giao diện"},
       {"name":"Chỉnh hiệu ứng Fluidity · 动画调节","version":"1.3-zh1","section":"Giao diện"},
+      {"name":"Hạt bay màn hình Flurry Particles · 粒子飘落","version":"0.1.0-zh1","section":"Giao diện"},
       {"name":"Giao diện thư mục FolderController14 · 文件夹定制","version":"1.0-zh1","section":"Màn hình chính"},
       {"name":"Giao diện thư mục FolderCustomizer · 文件夹外观调节","version":"1.0-zh1","section":"Màn hình chính"},
       {"name":"Chỉnh kiểu thư mục FolderFlow · 文件夹样式调节","version":"1.0-zh1","section":"Màn hình chính"},
@@ -398,9 +360,9 @@
       {"name":"Thu phóng icon chính GridMaster · 主屏幕图标缩放","version":"1.0-zh1","section":"Màn hình chính"},
       {"name":"GridSize GridSize · 桌面网格大小","version":"0.3","section":"Màn hình chính"},
       {"name":"Rung khi có thông báo HapticAlert · 弹窗震动提醒","version":"1.0-zh1","section":"Hệ thống"},
-      {"name":"Ngày & Giờ tiếng Pháp Heure et Date · 法语日期时间","version":"1.1.2","section":"Thanh trạng thái"},
+      {"name":"Ngày & Giờ tiếng Pháp Heure et Date · 法语日期时间","version":"1.1.5","section":"Thanh trạng thái"},
       {"name":"HideBar HideBar · 隐藏底栏","version":"1.0","section":"Màn hình khoá"},
-      {"name":"HideBar FR HideBar · 隐藏底栏 FR","version":"1.0.3","section":"Màn hình khoá"},
+      {"name":"HideBar FR HideBar · 隐藏底栏 FR","version":"1.0.5-zh1","section":"Màn hình khoá"},
       {"name":"Ẩn nền Dock Hide Dock Background · 隐藏Dock背景","version":"1.0.0","section":"Dock"},
       {"name":"Ẩn thanh home bar Hide Home Bar · 隐藏小白条","version":"1.0.0-zh1","section":"Hệ thống"},
       {"name":"Ẩn chấm xanh app mới Hide New App Dots · 隐藏新应用蓝点","version":"1.0.0-zh1","section":"Màn hình chính"},
@@ -409,7 +371,7 @@
       {"name":"Thanh home bar HomeBar · 手势条","version":"1.1.8","section":"Hệ thống"},
       {"name":"Nhãn màn hình chính Home Labels · 显隐","version":"1.0.0","section":"Màn hình chính"},
       {"name":"Bố cục màn hình chính Home Layout Extras · 主屏幕布局扩展","version":"1.0.0","section":"Màn hình chính"},
-      {"name":"Đồng hồ tiếng Pháp Horloge · 法语时钟","version":"1.2.2","section":"Màn hình khoá"},
+      {"name":"Đồng hồ tiếng Pháp Horloge · 法语时钟","version":"1.2.5","section":"Màn hình khoá"},
       {"name":"IconRadius IconRadius · 图标圆角","version":"1.0","section":"Màn hình chính"},
       {"name":"Bo góc icon tuỳ chỉnh IconRound · 图标圆角自定义","version":"1.2-zh1","section":"Màn hình chính"},
       {"name":"Hình dạng icon Icon Shapes · 图标形状","version":"1.0.3-zh1","section":"Màn hình chính"},
@@ -443,6 +405,7 @@
       {"name":"Giao diện CC Magma Magma Evo · 控制中心主题","version":"0.1.0-zh1","section":"Trung tâm điều khiển"},
       {"name":"Hiển thị Metal HUD · 显示","version":"1.0","section":"Hệ thống"},
       {"name":"MilkyWay Pro MilkyWay Pro · 银河 Pro","version":"1.2","section":"Đa nhiệm"},
+      {"name":"Thanh home bar nhỏ MiniBar · 迷你横条","version":"1.0.2-zh1","section":"Hệ thống"},
       {"name":"Nhịp icon Motion · 图标律动","version":"1.0.1-zh1","section":"Màn hình chính"},
       {"name":"Trang trí thẻ đa nhiệm MultiTaskX · 多任务卡片美化","version":"1.0-zh1","section":"Dock"},
       {"name":"Đồng hồ điểm ảnh MyGO!!!!! × Ave Mujica · 像素时钟","version":"1.1-zh1","section":"Giải trí"},
@@ -476,10 +439,12 @@
       {"name":"Dock nổi iPad Pad Dock · iPad悬浮Dock","version":"0.1.6-zh1","section":"Dock"},
       {"name":"Dock kiểu iPad PadDock · iPad 风格 Dock","version":"0.1-zh1","section":"Dock"},
       {"name":"Lật trang toàn cảnh PanoramaPages · 全景壁纸翻页","version":"0.1.0-zh2","section":"Màn hình chính"},
+      {"name":"Quy tắc theo ứng dụng Per-App Rules · 按 App 规则","version":"0.1.0-zh1","section":"Hệ thống"},
       {"name":"Hiệu ứng chấm mật mã PinAnim · 密码点动画","version":"0.1.0-zh2","section":"Giao diện"},
       {"name":"PullOver Pro PullOver Pro · 下拉窗口","version":"1.1.2","section":"Hệ thống"},
       {"name":"Thanh trạng thái thở Pulse Clock · 呼吸状态栏","version":"1.0-zh1","section":"Thanh trạng thái"},
       {"name":"Thanh trạng thái tĩnh Quiet Bar · 静态状态栏","version":"0.1.1","section":"Thanh trạng thái"},
+      {"name":"Trạng thái yên tĩnh QuietStatus · 安静状态栏","version":"1.0.0-zh1","section":"Thanh trạng thái"},
       {"name":"Cầu vồng trạng thái Rainbow Bar · 彩虹状态栏","version":"1.0-zh1","section":"Thanh trạng thái"},
       {"name":"Giao diện cổ điển RetroOS · 复古系统风格","version":"1.0-zh1","section":"Giao diện"},
       {"name":"Sửa khoá xoay màn hình RotationLockFix · 旋转锁定修复","version":"1.0.0-zh1","section":"Hệ thống"},
@@ -494,6 +459,7 @@
       {"name":"Ẩn dòng cài đặt SettingsPlus · 隐藏设置行","version":"1.0-zh1","section":"Ứng dụng"},
       {"name":"Danh sách Cài đặt SettingsX · 设置列表美化","version":"1.0-zh1","section":"Ứng dụng"},
       {"name":"Dock bên cạnh SideDock · 侧边程序坞","version":"1.0-zh1","section":"Dock"},
+      {"name":"Nút âm lượng chuyển bài Volume Skip Buttons · 音量键切歌","version":"0.1.0-zh1","section":"Cử chỉ"},
       {"name":"Chỉnh HUD âm lượng SmartVolumeControl3 · 音量 HUD","version":"0.1.0-zh1","section":"Hệ thống"},
       {"name":"Menu nổi Snapchat Snap Menu · Snapchat 悬浮菜单","version":"1.0-zh1","section":"Ứng dụng"},
       {"name":"Hình nền tuyết rơi Snow · 飘雪壁纸","version":"1.0-zh1","section":"Màn hình chính"},
@@ -519,7 +485,7 @@
       {"name":"SwitcherStyle SwitcherStyle · 切换器样式","version":"1.3","section":"Đa nhiệm"},
       {"name":"Tìm kiếm T9 T9Dialer · T9 拨号搜索","version":"0.1.0-zh2","section":"Ứng dụng"},
       {"name":"Chạm để khoá Tap to Lock · 点击锁屏","version":"1.0.0","section":"Màn hình chính"},
-      {"name":"Thử chủ đề test thème · 主题测试","version":"1.1.1","section":"Màn hình chính"},
+      {"name":"Thử chủ đề test thème · 主题测试","version":"1.1.3-zh1","section":"Màn hình chính"},
       {"name":"Icon trạng thái mảnh ThinBar · 细状态栏图标","version":"0.2.0-zh1","section":"Thanh trạng thái"},
       {"name":"TikTok Lite TikTok Lite · 推荐页去广告","version":"1.0-zh1","section":"Ứng dụng"},
       {"name":"TimeMover TimeMover · 时间挪移","version":"1.0","section":"Màn hình khoá"},
@@ -539,6 +505,7 @@
       {"name":"Hình nền video Video Wallpaper · 视频壁纸","version":"1.4-zh1","section":"Màn hình khoá"},
       {"name":"VivoStyle VivoStyle · vivo风格锁屏壁纸","version":"1.2","section":"Màn hình khoá"},
       {"name":"HUD âm lượng VolumeX · 音量 HUD 美化","version":"1.0-zh1","section":"Hệ thống"},
+      {"name":"Sóng nhạc màn khoá Lock Screen Waves · 锁屏音乐波浪","version":"0.1.0-zh1","section":"Màn hình khoá"},
       {"name":"Tên Wi-Fi Wi-Fi · 名字","version":"3.1","section":"Thanh trạng thái"},
       {"name":"X 120Hz X 120Hz · X 强制 120Hz","version":"1.3-zh1","section":"Ứng dụng"},
       {"name":"X Lite X Lite · X 去广告","version":"1.0-zh1","section":"Ứng dụng"},
@@ -556,8 +523,8 @@
       {"name":"Fanka: bỏ QC + GPS Fanka: No Ads · 翻咔去广告","version":"2.13","section":"Ứng dụng"},
       {"name":"WeChat chống thu hồi WeChat Anti-Recall · 微信防撤回","version":"1.1.0","section":"Ứng dụng"},
       {"name":"Chống thu hồi WeChat Anti-Recall (core) · 防撤回核心","version":"1.1","section":"Ứng dụng"},
-      {"name":"WeChat chống thu hồi+ WeChat Anti-Recall+ · 防撤回提示","version":"3.1","section":"Ứng dụng"},
-      {"name":"Thanh pin BatteryBar · 电池条","version":"1.1.4","section":"Barre d'accueil · Home bar"},
+      {"name":"WeChat chống thu hồi+ WeChat Anti-Recall+ · 防撤回提示","version":"3.3","section":"Ứng dụng"},
+      {"name":"Thanh pin BatteryBar · 电池条","version":"1.1.6-zh1","section":"Barre d'accueil · Home bar"},
       {"name":"Định dạng đồng hồ Clock Format · 自定义时钟格式","version":"1.0.1","section":"Thanh trạng thái"},
       {"name":"Bỏ quảng cáo JD Delivery No Ads · 秒送去广告","version":"1.0","section":"Ứng dụng"},
       {"name":"Thú cưng màn chính Home Screen Pet · 桌面小宠物","version":"1.2","section":"Giải trí"},
@@ -588,7 +555,7 @@
       {"name":"Bỏ popup dán No Paste Popup · 去粘贴弹窗 NoPaste","version":"1.0.0","section":"Quyền riêng tư"},
       {"name":"Thông báo mờ mờ Notification Blur · 通知毛玻璃","version":"1.0.2","section":"Notifications"},
       {"name":"Lọc Qimao Clean · 七猫净化","version":"1.2-zh1","section":"Ứng dụng"},
-      {"name":"ĐóngMultitâche CloseMultitâche · 一键关闭","version":"1.1.1","section":"Multitâche · Multitasking"},
+      {"name":"ĐóngMultitâche CloseMultitâche · 一键关闭","version":"1.5","section":"Multitâche · Multitasking"},
       {"name":"Weibo bỏ quảng cáo Weibo No Ads+ · 微博去广告增强","version":"2.0.6","section":"Ứng dụng"},
       {"name":"WeChat Ad Blocker WeChat Ad Blocker · 微信去广告","version":"1.1.8","section":"Ứng dụng"},
       {"name":"Nhắc nhở chống rút tiền WeChat Recall Notice · 防撤回提示","version":"1.1.1","section":"06 应用增强 · 微信"},
@@ -605,15 +572,11 @@
       {"name":"Bỏ quảng cáo Youdao No Ads · 有道翻译官去广告","version":"1.0","section":"Ứng dụng"}
     ]
   },
-  "https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json": {    "manifest": "https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json",    "packages": [
       {"name":"Camera Remap","version":"1.1","section":"Buttons"}
     ]
   },
-  "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json": {
-    "manifest": "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json",
-    "packages": [
+  "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json": {    "manifest": "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json",    "packages": [
       {"name":"Cask 3 (Discord)","version":"1.3","section":"Cask 3 (Apps)"},
       {"name":"Cask 3 (Facebook)","version":"1.3","section":"Cask 3 (Apps)"},
       {"name":"Cask 3 (Instagram)","version":"1.3","section":"Cask 3 (Apps)"},
@@ -631,9 +594,7 @@
       {"name":"TimeMover","version":"1.0","section":"Lock Screen"}
     ]
   },
-  "https://licht.dev/jinsb/": {
-    "manifest": "https://licht.dev/jinsb/",
-    "packages": [
+  "https://licht.dev/jinsb/": {    "manifest": "https://licht.dev/jinsb/",    "packages": [
       {"name":"GlassIsland","version":"0.1.0","section":"Dynamic Island","note":{"vi":"Đổi nền của Dynamic Island khi mở rộng sang kiểu kính. Theo tác giả, hỗ trợ iOS 27 còn thử nghiệm.","en":"Adds a glass-style background to expanded Dynamic Island controls. The author marks iOS 27 support as experimental."}}
     ]
   }
