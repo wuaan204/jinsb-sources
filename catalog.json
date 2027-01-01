@@ -100,7 +100,7 @@
   "https://jinsb.killed.wtf/": {    "manifest": "https://jinsb.killed.wtf/",
     "credit": {"publisher":"killed.wtf"},
     "packages": [
-      {"name":"Gravity","version":"1.0.35","section":"Home Screen","author":"killed.wtf"},
+      {"name":"Gravity","version":"1.0.37","section":"Home Screen","author":"killed.wtf"},
       {"name":"BrowserRedirect","version":"1.1.2","section":"Browser"}
     ]
   },
@@ -110,7 +110,8 @@
       {"name":"Edge Glow","version":"1.0","section":"System","author":"jxyytf"},
       {"name":"LockHTML Reborn","version":"1.3","section":"Lock Screen","author":"jxyytf"},
       {"name":"VideoLockscreen","version":"1.8","section":"Lock Screen","author":"jxyytf"},
-      {"name":"Volume Bar","version":"1.0","section":"System","author":"jxyytf"}
+      {"name":"Volume Bar","version":"1.0","section":"System","author":"jxyytf"},
+      {"name":"Zeppelin Reborn","version":"1.0","section":"System","author":"jxyytf"}
     ]
   },
   "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json": {    "manifest": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
@@ -119,7 +120,7 @@
       {"name":"ColorBadge","version":"1.3.2","section":"Écran d'accueil · Home Screen","author":"YV5B0"},
       {"name":"BatteryBar","version":"1.1.6","section":"Barre d'accueil · Home bar","author":"YV5B0"},
       {"name":"Bonne année 2027 🎆","version":"1.0","section":"🎉 Bonne année 2027 🎉","author":"YV5B0"},
-      {"name":"CloseMultitâche","version":"1.5","section":"Multitâche · Multitasking","author":"YV5B0"},
+      {"name":"CloseMultitâche","version":"1.7","section":"Multitâche · Multitasking","author":"YV5B0"},
       {"name":"DockBounce","version":"1.3","section":"Dock","author":"YV5B0"},
       {"name":"2nd (Multi-Language)","version":"1.1.5","section":"Barre d'état · Status bar","author":"YV5B0"},
       {"name":"HideBar","version":"1.0.5","section":"Écran verrouillé · Lock Screen","author":"Alaaaya ; version FR : YV5B0"},
@@ -134,7 +135,7 @@
     "packages": [
       {"name":"DockPlus","version":"1.0.1","section":"Dock","author":"cla33ic"},
       {"name":"LockIcon","version":"1.3","section":"Lock Screen","author":"cla33ic"},
-      {"name":"LockLyrics (beta)","version":"0.9","section":"Lock Screen","author":"cla33ic"}
+      {"name":"LockLyrics (beta)","version":"0.9.1","section":"Lock Screen","author":"cla33ic"}
     ]
   },
   "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main": {    "manifest": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
@@ -143,11 +144,10 @@
       {"name":"BS Activador","version":"1.5.3","section":"System","author":"BS, Jond_ie"},
       {"name":"AppData Panel","version":"1.0.0","section":"Home Screen","author":"BS, Jond_ie"},
       {"name":"Atajos en silencio","version":"1.0.0","section":"Notifications","author":"BS"},
-      {"name":"BSQuickCC","version":"1.0.0","section":"System","author":"BS"},
+      {"name":"BSQuickCC","version":"1.2.0","section":"System","author":"BS"},
       {"name":"Captura silenciosa","version":"1.0.0","section":"System","author":"BS"},
       {"name":"Cerrar todo","version":"1.0.1","section":"System","author":"BS"},
-      {"name":"Scroll automático","version":"2.3.0","section":"System","author":"BS"},
-      {"name":"BS Sin Aviso de Pegar","version":"1.0.0","section":"System","author":"BS"}
+      {"name":"Scroll automático","version":"2.3.0","section":"System","author":"BS"}
     ]
   },
   "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json": {    "manifest": "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json",
@@ -175,7 +175,7 @@
   "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/": {    "manifest": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/repo.json",
     "credit": {"github":"Afnas-shan"},
     "packages": [
-      {"name":"GlassBadge","version":"1.7","section":"Utilities","author":"Afnas"}
+      {"name":"GlassBadge","version":"1.8","section":"Utilities","author":"Afnas"}
     ]
   },
   "https://raw.githubusercontent.com/elixss/jinsb-source/main/public": {    "manifest": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public/repo.json",
@@ -310,7 +310,7 @@
       {"name":"Hiệu ứng list Photos Cask · 列表动画（Photos 照片","version":"1.0-zh1","section":"Cask 3","author":"Hann · 007over汉化"},
       {"name":"Đóng tất cả ứng dụng Cerrar todo · 一键关闭全部应用","version":"1.0.1-zh1","section":"Dock","author":"BS · 007over汉化"},
       {"name":"Hiệu ứng sạc pin Charge · 充电动画","version":"0.1.0-zh1","section":"Giao diện","author":"Jamie · 007over汉化"},
-      {"name":"Viền màu chuyển động Chroma · 彩色边缘流光","version":"0.1.0-zh1","section":"Giao diện","author":"Jamie · 007over汉化"},
+      {"name":"Viền màu chuyển động Chroma · 彩色边缘流光","version":"0.1.2","section":"Giao diện","author":"Jamie · 007over汉化"},
       {"name":"Trung tâm điều khiển kiểu iOS 16 ClassicCC16 · iOS 16 风格控制中心","version":"1.0.2-zh1","section":"Trung tâm điều khiển","author":"urzex-cool · 007over汉化"},
       {"name":"Thư mục cổ điển ClassicFolders 2 · 经典文件夹","version":"1.0-zh1","section":"Màn hình chính","author":"Houdini27 · 007over汉化"},
       {"name":"Ẩn tên icon CleanLabels · 隐藏图标名称","version":"1.0-zh1","section":"Màn hình chính","author":"Houdini27 · 007over汉化"},
@@ -420,6 +420,7 @@
       {"name":"Hình dạng icon Icon Shapes · 图标形状","version":"1.0.3-zh1","section":"Màn hình chính","author":"Jond_ie · 007over汉化"},
       {"name":"Bo góc & zoom icon Iconify · 图标圆角缩放","version":"1.0-zh1","section":"Màn hình chính","author":"Houdini27 · 007over汉化"},
       {"name":"Instagram Lite Instagram Lite · Instagram去广告","version":"0.1.0-zh1","section":"Ứng dụng","author":"Jamie · 007over汉化"},
+      {"name":"Lời bài hát đảo thông minh Dynamic Island Lyrics · 灵动岛歌词","version":"0.20.0","section":"Dynamic Island","author":"QQ127"},
       {"name":"Lệch Dynamic Island IslandOffset · 灵动岛偏移","version":"1.0-zh1","section":"Thanh trạng thái","author":"amania · 007over汉化"},
       {"name":"Hạ Dynamic Island Island Offset · 灵动岛下移","version":"0.5.2-zh1","section":"Thanh trạng thái","author":"m3trika · 007over汉化"},
       {"name":"IslandPets IslandPets · 灵动岛宠物","version":"1.1","section":"Dynamic Island","author":"Alaaaya"},
@@ -453,6 +454,7 @@
       {"name":"Trang trí thẻ đa nhiệm MultiTaskX · 多任务卡片美化","version":"1.0-zh1","section":"Dock","author":"Houdini27 · 007over汉化"},
       {"name":"Đồng hồ điểm ảnh MyGO!!!!! × Ave Mujica · 像素时钟","version":"1.1-zh1","section":"Giải trí","author":"ting · 007over汉化"},
       {"name":"Chủ đề icon NeonBoard · 图标主题","version":"0.1.1-zh1","section":"Giao diện","author":"ArtikusHG、Nnnnnnn274 · 007over汉化"},
+      {"name":"Nguồn lời NetEase NetEase Lyrics · 网易云歌词源","version":"0.1.0","section":"Dynamic Island","author":"QQ127"},
       {"name":"Phông chữ tốc độ mạng NetFont · 网速字体","version":"1.1.1","section":"Thanh trạng thái","author":"田"},
       {"name":"Tương phản tốc độ mạng NetHUD · 网速对比度","version":"1.3.2-zh1","section":"Thanh trạng thái","author":"x-dr · 007over汉化"},
       {"name":"NetHUD tự đổi màu NetHUD Adaptive · 网速颜色自适应","version":"1.0.3-zh1","section":"Thanh trạng thái","author":"charlesqin7 · 007over汉化"},
@@ -479,13 +481,14 @@
       {"name":"Đang phát Now Playing · 正在播放","version":"0.3","section":"Màn hình chính","author":"Skylo"},
       {"name":"Cử chỉ một tay OneHandiOS · 单手手势","version":"0.1.0-zh2","section":"Cử chỉ","author":"jangcuber · 007over汉化"},
       {"name":"Dock vòng tròn OrbitDock · 轮盘程序坞","version":"0.1.1-zh1","section":"Dock","author":"mattisklein · 007over汉化"},
-      {"name":"Dock nổi iPad Pad Dock · iPad悬浮Dock","version":"0.1.6-zh1","section":"Dock","author":"Jamie · 007over汉化"},
+      {"name":"Dock nổi iPad Pad Dock · iPad悬浮Dock","version":"0.1.7","section":"Dock","author":"Jamie · 007over汉化"},
       {"name":"Dock kiểu iPad PadDock · iPad 风格 Dock","version":"0.1-zh1","section":"Dock","author":"gohu · 007over汉化"},
       {"name":"Lật trang toàn cảnh PanoramaPages · 全景壁纸翻页","version":"0.1.0-zh2","section":"Màn hình chính","author":"jangcuber · 007over汉化"},
       {"name":"Quy tắc theo ứng dụng Per-App Rules · 按 App 规则","version":"0.1.0-zh1","section":"Hệ thống","author":"Jamie · 007over汉化"},
       {"name":"Hiệu ứng chấm mật mã PinAnim · 密码点动画","version":"0.1.0-zh2","section":"Giao diện","author":"jangcuber · 007over汉化"},
       {"name":"PullOver Pro PullOver Pro · 下拉窗口","version":"1.1.2","section":"Hệ thống","author":"c1d3r, Jond_ie"},
       {"name":"Thanh trạng thái thở Pulse Clock · 呼吸状态栏","version":"1.0-zh1","section":"Thanh trạng thái","author":"lxreeeeeeeeenz · 007over汉化"},
+      {"name":"Nguồn lời QQ Music QQ Music Lyrics · QQ音乐歌词源","version":"0.2.0","section":"Dynamic Island","author":"QQ127"},
       {"name":"Thanh trạng thái tĩnh Quiet Bar · 静态状态栏","version":"0.1.1","section":"Thanh trạng thái","author":"Kade's Lab"},
       {"name":"Trạng thái yên tĩnh QuietStatus · 安静状态栏","version":"1.0.0-zh1","section":"Thanh trạng thái","author":"Yan · 007over汉化"},
       {"name":"Cầu vồng trạng thái Rainbow Bar · 彩虹状态栏","version":"1.0-zh1","section":"Thanh trạng thái","author":"lxreeeeeeeeenz · 007over汉化"},
@@ -549,6 +552,7 @@
       {"name":"VivoStyle VivoStyle · vivo风格锁屏壁纸","version":"1.2","section":"Màn hình khoá","author":"John Herry"},
       {"name":"HUD âm lượng VolumeX · 音量 HUD 美化","version":"1.0-zh1","section":"Hệ thống","author":"Houdini27 · 007over汉化"},
       {"name":"Sóng nhạc màn khoá Lock Screen Waves · 锁屏音乐波浪","version":"0.1.0-zh1","section":"Màn hình khoá","author":"Jamie · 007over汉化"},
+      {"name":"Tự rời nhóm WeChat WeChat Leave Group · 防拉群","version":"1.0.3","section":"06 应用增强 · 微信","author":"QQ127"},
       {"name":"Tên Wi-Fi Wi-Fi · 名字","version":"3.1","section":"Thanh trạng thái","author":"iosjs"},
       {"name":"X 120Hz X 120Hz · X 强制 120Hz","version":"1.3-zh1","section":"Ứng dụng","author":"port · 007over汉化"},
       {"name":"X Lite X Lite · X 去广告","version":"1.0-zh1","section":"Ứng dụng","author":"34306、NeoFreeBird · 007over汉化"},
@@ -644,7 +648,7 @@
   "https://licht.dev/jinsb/": {    "manifest": "https://licht.dev/jinsb/",
     "credit": {"publisher":"Licht"},
     "packages": [
-      {"name":"GlassIsland","version":"0.1.0","section":"Dynamic Island","author":"Licht","note":{"vi":"Đổi nền của Dynamic Island khi mở rộng sang kiểu kính. Theo tác giả, hỗ trợ iOS 27 còn thử nghiệm.","en":"Adds a glass-style background to expanded Dynamic Island controls. The author marks iOS 27 support as experimental."}}
+      {"name":"GlassIsland","version":"0.1.1","section":"Dynamic Island","author":"Licht"}
     ]
   }
 }
