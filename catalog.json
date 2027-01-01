@@ -88,6 +88,7 @@
       {"name":"Icon Shapes","version":"0.3","section":"SpringBoard","author":"Lumid"},
       {"name":"Island Glow","version":"0.2","section":"SpringBoard","author":"Lumid"},
       {"name":"LineageQS","version":"0.4","section":"Control Center","author":"Lumid, after makr (MakrSas)"},
+      {"name":"Lock Screen 15","version":"0.1","section":"Lock Screen","author":"Lumid, after aronsz26"},
       {"name":"Snow & Rain","version":"0.2","section":"Fun","author":"Lumid"},
       {"name":"Status Colors","version":"0.1","section":"SpringBoard","author":"Lumid"},
       {"name":"iPad Dock","version":"0.3","section":"SpringBoard","author":"Lumid"}
@@ -678,6 +679,13 @@
     "packages": [
       {"name":"GlassIsland","version":"0.1.1","section":"Dynamic Island","author":"Licht"},
       {"name":"NoFace","version":"0.1.0","section":"Lock Screen","author":"Licht"}
+    ]
+  },
+  "https://raw.githubusercontent.com/santhosh-D-subramani/Tamil-numerals/main/repo.json": {    "manifest": "https://raw.githubusercontent.com/santhosh-D-subramani/Tamil-numerals/main/repo.json",
+    "credit": {"github":"santhosh-D-subramani"},
+    "packages": [
+      {"name":"Tamil Numerals (SpringBoard)","version":"1.2","section":"System","author":"Santhosh"},
+      {"name":"Tamil Lock Clock","version":"1.2","section":"Lock Screen","author":"Santhosh"}
     ]
   }
 }
