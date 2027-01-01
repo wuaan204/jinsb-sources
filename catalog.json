@@ -145,8 +145,8 @@
       {"name":"AppData Panel","version":"1.0.0","section":"Home Screen","author":"BS, Jond_ie"},
       {"name":"Atajos en silencio","version":"1.0.0","section":"Notifications","author":"BS"},
       {"name":"Captura silenciosa","version":"1.0.0","section":"System","author":"BS"},
+      {"name":"BS Cerrar CC (Wi-Fi)","version":"1.0.0","section":"System","author":"BS"},
       {"name":"Cerrar todo","version":"1.0.1","section":"System","author":"BS"},
-      {"name":"BS Detective (temporal)","version":"1.0.0","section":"System","author":"BS"},
       {"name":"Scroll automático","version":"2.3.0","section":"System","author":"BS"}
     ]
   },
