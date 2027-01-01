@@ -1,0 +1,110 @@
+import { readFile, rename, writeFile } from "node:fs/promises";
+
+const catalogPath = "catalog.json";
+const maxManifestBytes = 8 * 1024 * 1024;
+const readme = await readFile("README.md", "utf8");
+const previousText = await readFile(catalogPath, "utf8");
+const previous = JSON.parse(previousText);
+const sources = [...new Set([...readme.matchAll(/^### \[[^\]\r\n]+\]\((https:\/\/[^\s)]+)\)\r?$/gm)]
+  .map((match) => match[1]))];
+
+if (sources.length === 0) throw new Error("No source URLs found in README.md.");
+
+function isSameOrigin(candidate, source) {
+  return candidate.protocol === "https:" && candidate.origin === source.origin
+    && !candidate.username && !candidate.password;
+}
+
+function clean(value, limit) {
+  return typeof value === "string"
+    ? value.replace(/[\s\u0000-\u001f\u007f]+/g, " ").trim().slice(0, limit)
+    : "";
+}
+
+async function readManifest(candidate, source) {
+  const signal = AbortSignal.timeout(12_000);
+  let endpoint = candidate;
+  for (let redirects = 0; redirects <= 3; redirects += 1) {
+    const response = await fetch(endpoint, { signal, redirect: "manual" });
+    if ([301, 302, 303, 307, 308].includes(response.status)) {
+      await response.body?.cancel();
+      const location = response.headers.get("location");
+      if (!location) throw new Error("Redirect without a location.");
+      endpoint = new URL(location, endpoint);
+      if (!isSameOrigin(endpoint, source)) throw new Error("Redirect leaves the source origin.");
+      continue;
+    }
+    if (!response.ok || !response.body || response.headers.get("content-type")?.includes("text/html")) {
+      await response.body?.cancel();
+      throw new Error("No JSON manifest at this endpoint.");
+    }
+
+    let length = 0;
+    const chunks = [];
+    for await (const chunk of response.body) {
+      length += chunk.length;
+      if (length > maxManifestBytes) throw new Error("Manifest exceeds the size limit.");
+      chunks.push(chunk);
+    }
+    return JSON.parse(Buffer.concat(chunks).toString("utf8").replace(/^\uFEFF/, ""));
+  }
+  throw new Error("Too many manifest redirects.");
+}
+
+async function refreshSource(url) {
+  const source = new URL(url);
+  const saved = previous[url];
+  const notes = new Map((saved?.packages ?? [])
+    .filter(({ note }) => note)
+    .map(({ name, version, note }) => [JSON.stringify([name, version]), note]));
+  const guessed = new URL(source);
+  guessed.pathname = guessed.pathname.replace(/\/+$/, "") + "/repo.json";
+  const candidates = [...new Set([saved?.manifest, url, guessed.href].filter(Boolean))];
+  for (const candidate of candidates) {
+    const endpoint = new URL(candidate);
+    if (!isSameOrigin(endpoint, source)) continue;
+    try {
+      const data = await readManifest(endpoint, source);
+      if (!Array.isArray(data.packages)) throw new Error("Manifest has no package array.");
+      const packages = data.packages.map((item) => {
+        const name = clean(item?.name, 220);
+        if (!name) throw new Error("Manifest has a package without a name.");
+        const version = clean(String(item.version ?? ""), 50);
+        const section = clean(item.section, 100);
+        const note = notes.get(JSON.stringify([name, version]));
+        return { name, version, section, ...(note && { note }) };
+      });
+      return { manifest: candidate, packages };
+    } catch {
+      // Try the other same-origin manifest addresses before falling back to the saved catalog.
+    }
+  }
+  console.warn("Could not refresh %s. %s", url, saved ? "Keeping its previous catalog." : "No saved catalog.");
+  return saved;
+}
+
+// Cap concurrency to avoid making every request at once.
+const results = [];
+for (let offset = 0; offset < sources.length; offset += 8) {
+  results.push(...await Promise.all(sources.slice(offset, offset + 8).map(refreshSource)));
+}
+
+const entries = sources.map((url, index) => [url, results[index]]).filter(([, entry]) => entry);
+if (entries.length === 0) throw new Error("No source catalogs could be refreshed or recovered.");
+
+// Keep one package per line so additions and version changes are easy to review in Git.
+const serialized = entries.map(([url, { manifest, packages }]) => [
+  "  " + JSON.stringify(url) + ": {",
+  '    "manifest": ' + JSON.stringify(manifest) + ",",
+  '    "packages": [' + (packages.length ? "\n" : ""),
+  packages.map((item) => "      " + JSON.stringify(item)).join(",\n"),
+  (packages.length ? "\n    " : "") + "]\n  }",
+].join("")).join(",\n");
+
+const updated = "{\n" + serialized + "\n}\n";
+if (updated !== previousText) {
+  await writeFile(catalogPath + ".tmp", updated);
+  await rename(catalogPath + ".tmp", catalogPath);
+}
+console.log("Catalog contains %d packages across %d sources.",
+  entries.reduce((total, [, entry]) => total + entry.packages.length, 0), entries.length);

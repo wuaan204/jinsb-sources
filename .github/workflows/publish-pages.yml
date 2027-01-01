@@ -1,0 +1,74 @@
+name: Refresh tweak catalog and publish Pages
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - README.en.md
+      - catalog.json
+      - index.html
+      - site.js
+      - styles.css
+      - '*.png'
+      - .nojekyll
+
+concurrency:
+  group: jinsb-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Refresh the source catalogs
+        run: |
+          node scripts/refresh-catalog.mjs
+          if ! git diff --quiet -- catalog.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- catalog.json
+            git commit -m 'Refresh tweak catalog'
+            git push origin HEAD:refs/heads/main
+          fi
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Prepare static files
+        run: |
+          mkdir -p _site
+          cp .nojekyll index.html site.js styles.css favicon.png apple-touch-icon.png README.md README.en.md catalog.json _site/
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
