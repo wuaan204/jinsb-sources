@@ -1,5 +1,7 @@
 # Nguồn tweak cho jinsb
 
+**Tiếng Việt** · [English](README.en.md)
+
 Tổng hợp 24 nguồn tweak cho jinsb để anh em trải nghiệm và vọc vạch.
 
 Bấm tên nguồn để mở link. Để sao chép, bấm biểu tượng **Copy** ở góc trên bên phải của ô URL. Trên máy tính, rê chuột vào ô để hiện nút.

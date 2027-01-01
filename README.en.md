@@ -1,0 +1,153 @@
+# Jinsb tweak sources
+
+[Tiếng Việt](README.md) · **English**
+
+A collection of 24 tweak sources for jinsb.
+
+Select a source name to open its link. To copy a URL, use the **Copy** button in the top-right corner of its box. On desktop, hover over the box to reveal the button.
+
+## Source list
+
+### [Lober26 Source](https://loberjailed.github.io/Lober26-Source/stable.json)
+
+```text
+https://loberjailed.github.io/Lober26-Source/stable.json
+```
+
+### [Alaaaya · DockMotion](https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json)
+
+```text
+https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json
+```
+
+### [rAze-ux · Hvrizxn](https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json)
+
+```text
+https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json
+```
+
+### [NightVibes33 · jinsb](https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json)
+
+```text
+https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json
+```
+
+### [SpringBoard Accents](https://xnucade.github.io/springboard-accents/)
+
+```text
+https://xnucade.github.io/springboard-accents/
+```
+
+### [jinsb.mommy.wiki](https://jinsb.mommy.wiki/)
+
+```text
+https://jinsb.mommy.wiki/
+```
+
+### [rAze-ux · Dynamic](https://raze-ux.github.io/dynamic/)
+
+```text
+https://raze-ux.github.io/dynamic/
+```
+
+### [jond-ie · jinsb-repo](https://jond-ie.github.io/jinsb-repo/)
+
+```text
+https://jond-ie.github.io/jinsb-repo/
+```
+
+### [repo.ya-ebal.mom](https://repo.ya-ebal.mom/)
+
+```text
+https://repo.ya-ebal.mom/
+```
+
+### [Rin · jinsb](https://repo.rin.pink/jinsb/)
+
+```text
+https://repo.rin.pink/jinsb/
+```
+
+### [jinsb.killed.wtf](https://jinsb.killed.wtf/)
+
+```text
+https://jinsb.killed.wtf/
+```
+
+### [jayybg · Cool Tweaks](https://jayybg.github.io/jinsb-cooltweaks/)
+
+```text
+https://jayybg.github.io/jinsb-cooltweaks/
+```
+
+### [DamiienL · YV5B0Repo](https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json)
+
+```text
+https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json
+```
+
+### [cla33ic · jinsb-tweaks](https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json)
+
+```text
+https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json
+```
+
+### [bernardojsm89 · jinsb-tweaks](https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main)
+
+```text
+https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main
+```
+
+### [Samae Themes · Solo](https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json)
+
+```text
+https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json
+```
+
+### [adnan120hz · CC Fix](https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/)
+
+```text
+https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/
+```
+
+### [daokethinh-tech · jinsb-thinh](https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json)
+
+```text
+https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json
+```
+
+### [Afnas-shan · jinsb-source](https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/)
+
+```text
+https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/
+```
+
+### [elixss · jinsb-source](https://raw.githubusercontent.com/elixss/jinsb-source/main/public)
+
+```text
+https://raw.githubusercontent.com/elixss/jinsb-source/main/public
+```
+
+### [dangdi.dev · jinsb](https://dangdi.dev/jinsb/)
+
+```text
+https://dangdi.dev/jinsb/
+```
+
+### [John Herry Repo](https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json)
+
+```text
+https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json
+```
+
+### [xandergreer · jinsb-source](https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json)
+
+```text
+https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json
+```
+
+### [Mr-P0tat00 · DuoBar](https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json)
+
+```text
+https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json
+```
