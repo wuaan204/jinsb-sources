@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) · **English** · [Open the website](https://wuaan204.github.io/jinsb-sources/)
 
-A collection of 25 tweak sources for jinsb.
+A collection of 26 tweak sources for jinsb.
 
 Select a source name to open its link. To copy a URL, use the **Copy** button in the top-right corner of its box. On desktop, hover over the box to reveal the button.
 
@@ -156,4 +156,10 @@ https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json
 
 ```text
 https://licht.dev/jinsb/
+```
+
+### [santhosh-D-subramani · Tamil Numerals](https://raw.githubusercontent.com/santhosh-D-subramani/Tamil-numerals/main/repo.json)
+
+```text
+https://raw.githubusercontent.com/santhosh-D-subramani/Tamil-numerals/main/repo.json
 ```
