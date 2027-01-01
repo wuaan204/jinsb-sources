@@ -2,7 +2,7 @@
 
 [Tiếng Việt](README.md) · **English**
 
-A collection of 24 tweak sources for jinsb.
+A collection of 25 tweak sources for jinsb.
 
 Select a source name to open its link. To copy a URL, use the **Copy** button in the top-right corner of its box. On desktop, hover over the box to reveal the button.
 
@@ -150,4 +150,10 @@ https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json
 
 ```text
 https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json
+```
+
+### [licht.dev · jinsb](https://licht.dev/jinsb/)
+
+```text
+https://licht.dev/jinsb/
 ```

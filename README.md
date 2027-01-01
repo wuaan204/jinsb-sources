@@ -2,7 +2,7 @@
 
 **Tiếng Việt** · [English](README.en.md)
 
-Tổng hợp 24 nguồn tweak cho jinsb để anh em trải nghiệm và vọc vạch.
+Tổng hợp 25 nguồn tweak cho jinsb để anh em trải nghiệm và vọc vạch.
 
 Bấm tên nguồn để mở link. Để sao chép, bấm biểu tượng **Copy** ở góc trên bên phải của ô URL. Trên máy tính, rê chuột vào ô để hiện nút.
 
@@ -150,4 +150,10 @@ https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json
 
 ```text
 https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json
+```
+
+### [licht.dev · jinsb](https://licht.dev/jinsb/)
+
+```text
+https://licht.dev/jinsb/
 ```
