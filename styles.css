@@ -27,7 +27,7 @@ button:disabled { cursor: default; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 .topbar { border-bottom: 1px solid var(--border); }
-.topbar-inner, .top-actions, .brand, .languages, .footer { display: flex; align-items: center; }
+.topbar-inner, .top-actions, .brand, .languages, .social-links, .social-link, .footer { display: flex; align-items: center; }
 .topbar-inner { justify-content: space-between; flex-wrap: wrap; min-height: 64px; padding-block: 6px; gap: 8px 12px; }
 .brand { font: 700 17px var(--mono); white-space: nowrap; }
 .brand-mark {
@@ -42,13 +42,17 @@ button:disabled { cursor: default; }
   font-size: 20px;
 }
 .brand-secondary { color: var(--muted); }
-.top-actions { gap: 18px; }
+.top-actions { gap: 12px; }
 .languages { background: #101a15; border: 1px solid var(--border); padding: 3px; border-radius: 9px; }
 .languages button { border: 0; border-radius: 6px; min-height: 34px; padding-inline: 11px; background: transparent; color: var(--muted); font: 700 12px var(--mono); }
 .languages button[aria-pressed="true"] { color: var(--accent); background: #24372a; }
-.github { font-size: 14px; font-weight: 700; padding-block: 10px; }
-.github span, .footer a { color: var(--muted); }
-.github:hover, .footer a:hover { color: var(--accent); }
+.social-links { gap: 4px; }
+.social-link { justify-content: center; gap: 7px; min-inline-size: 40px; min-block-size: 40px; padding-inline: 9px; border-radius: 7px; font-size: 14px; font-weight: 700; }
+.social-link:hover { background: var(--panel-raised); color: var(--accent); }
+.github-mark { flex: none; object-fit: contain; }
+.x-mark { font: 700 17px/1 "Segoe UI Symbol", system-ui, sans-serif; }
+.footer a { color: var(--muted); }
+.footer a:hover { color: var(--accent); }
 
 .hero {
   isolation: isolate;
@@ -190,6 +194,11 @@ h2 { margin: 0; font-size: clamp(28px, 4vw, 43px); letter-spacing: -0.06em; line
 
 @media (max-width: 720px) {
   :root { --page-gutter: 16px; }
+  .top-actions { gap: 7px; }
+  .brand { font-size: 14px; }
+  .brand-mark { margin-inline-end: 6px; }
+  .languages button { padding-inline: 7px; }
+  .social-label { display: none; }
   .hero { grid-template-columns: minmax(0, 1fr); min-block-size: 0; margin-block: 16px 26px; }
   .hero-copy { padding: 27px 21px 0; }
   h1 { font-size: clamp(40px, 10.5vw, 64px); }
@@ -207,10 +216,7 @@ h2 { margin: 0; font-size: clamp(28px, 4vw, 43px); letter-spacing: -0.06em; line
 }
 
 @media (max-width: 370px) {
-  .top-actions { gap: 10px; }
-  .brand { font-size: 14px; }
-  .brand-mark { margin-inline-end: 6px; }
-  .languages button { padding-inline: 7px; }
+  .brand-secondary { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) { .source-card { transition: none; } }

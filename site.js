@@ -78,6 +78,7 @@ const tweakResultTemplate = document.querySelector("#tweak-result-template");
 const notification = document.querySelector("#notification");
 const languageGroup = document.querySelector("#languages");
 const languageButtons = languageGroup.querySelectorAll("button");
+const languagePreferenceKey = "jinsb-sources.language";
 
 let language = document.documentElement.lang;
 let sources = [];
@@ -349,6 +350,18 @@ function setLanguage(value) {
   renderDirectory();
 }
 
+function restoreLanguage() {
+  let savedLanguage;
+  try {
+    savedLanguage = localStorage.getItem(languagePreferenceKey);
+  } catch {
+    return;
+  }
+  if (Object.hasOwn(messages, savedLanguage) && savedLanguage !== language) {
+    setLanguage(savedLanguage);
+  }
+}
+
 async function copyUrl(button, field) {
   const text = messages[language];
   let message;
@@ -413,6 +426,15 @@ search.addEventListener("input", () => {
   searchTimer = setTimeout(renderDirectory, 150);
 });
 for (const button of languageButtons) {
-  button.addEventListener("click", () => setLanguage(button.dataset.lang));
+  button.addEventListener("click", () => {
+    const selected = button.dataset.lang;
+    setLanguage(selected);
+    try {
+      localStorage.setItem(languagePreferenceKey, selected);
+    } catch {
+      // The selection still applies to the current page when storage is blocked.
+    }
+  });
 }
+restoreLanguage();
 loadSources();

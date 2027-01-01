@@ -52,7 +52,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p _site
-          cp .nojekyll index.html site.js styles.css favicon.png apple-touch-icon.png README.md README.en.md catalog.json _site/
+          cp .nojekyll index.html site.js styles.css favicon.png apple-touch-icon.png github-mark.png README.md README.en.md catalog.json _site/
       - name: Upload the site
         uses: actions/upload-pages-artifact@v4
         with:
