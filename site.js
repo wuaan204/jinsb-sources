@@ -10,6 +10,14 @@ const messages = {
     languages: "Ngôn ngữ",
     search: "Tìm tên nguồn hoặc URL",
     open: "Mở",
+    details: "Chi tiết",
+    tweaks: (total) => total + " tweak",
+    catalogNote: "Danh sách từ manifest của nguồn.",
+    noCatalog: "Chưa có danh mục tweak cho nguồn này.",
+    manifest: "Mở manifest gốc ↗",
+    openSource: "Mở nguồn gốc ↗",
+    filterTweaks: "Lọc tweak trong nguồn này",
+    noTweaks: "Không tìm thấy tweak phù hợp.",
     copy: "Sao chép",
     copied: "Đã sao chép link",
     copyError: "Không sao chép được. URL đã được chọn để bạn sao chép thủ công.",
@@ -28,6 +36,14 @@ const messages = {
     languages: "Language",
     search: "Search source names or URLs",
     open: "Open",
+    details: "Details",
+    tweaks: (total) => total + (total === 1 ? " tweak" : " tweaks"),
+    catalogNote: "Package list from the source manifest.",
+    noCatalog: "This source does not have a package list here yet.",
+    manifest: "View original manifest ↗",
+    openSource: "Open source ↗",
+    filterTweaks: "Filter tweaks in this source",
+    noTweaks: "No matching tweaks.",
     copy: "Copy",
     copied: "Link copied",
     copyError: "Copy failed. The URL is selected for manual copying.",
@@ -50,6 +66,8 @@ const languageButtons = languageGroup.querySelectorAll("button");
 
 let language = document.documentElement.lang;
 let sources = [];
+let catalog = {};
+const openDetails = new Set();
 let loadState = "loading";
 let notificationTimer;
 let lastNotification = "";
@@ -84,7 +102,97 @@ function createCard({ name, url }, number, text) {
   copyButton.setAttribute("commandfor", urlField.id);
   copyButton.setAttribute("aria-label", `${text.copy} ${name}`);
   copyButton.querySelector(".copy-label").textContent = text.copy;
+
+  const details = card.querySelector(".source-details");
+  const entry = catalog[url];
+  const label = card.querySelector(".details-label");
+  label.textContent = text.details;
+  const sourceContext = document.createElement("span");
+  sourceContext.className = "visually-hidden";
+  sourceContext.textContent = " · " + name;
+  label.append(sourceContext);
+  card.querySelector(".details-count").textContent = entry ? text.tweaks(entry.packages.length) : "";
+  const body = card.querySelector(".details-body");
+  const displayLanguage = language;
+  details.addEventListener("toggle", () => {
+    if (!details.open) {
+      openDetails.delete(url);
+      return;
+    }
+    openDetails.add(url);
+    if (!body.hasChildNodes()) renderDetails(body, entry, name, url, text, displayLanguage);
+  });
+  details.open = openDetails.has(url);
   return card;
+}
+
+function renderDetails(body, entry, name, url, text, displayLanguage) {
+  const note = document.createElement("p");
+  note.className = "details-note";
+  note.textContent = entry ? text.catalogNote : text.noCatalog;
+  const sourceLink = document.createElement("a");
+  sourceLink.className = "manifest-link";
+  sourceLink.href = entry ? entry.manifest : url;
+  sourceLink.target = "_blank";
+  sourceLink.rel = "noopener noreferrer";
+  sourceLink.textContent = entry ? text.manifest : text.openSource;
+  body.append(note);
+
+  if (entry) {
+    const packages = document.createElement("ul");
+    packages.className = "tweak-list";
+    const emptyMessage = document.createElement("p");
+    emptyMessage.className = "tweak-empty";
+    emptyMessage.textContent = text.noTweaks;
+    emptyMessage.hidden = true;
+    emptyMessage.setAttribute("role", "status");
+
+    const rows = entry.packages.map((tweak) => {
+      const row = document.createElement("li");
+      row.className = "tweak-entry";
+      const title = document.createElement("strong");
+      title.className = "tweak-name";
+      title.textContent = tweak.name;
+      const metadata = document.createElement("span");
+      metadata.className = "tweak-meta";
+      metadata.textContent = [tweak.section, tweak.version].filter(Boolean).join(" · ");
+      row.append(title, metadata);
+      const description = tweak.note?.[displayLanguage];
+      if (description) {
+        const paragraph = document.createElement("p");
+        paragraph.className = "tweak-note";
+        paragraph.textContent = description;
+        row.append(paragraph);
+      }
+      packages.append(row);
+      return { row, keywords: row.textContent.toLowerCase() };
+    });
+
+    if (rows.length > 20) {
+      const filter = document.createElement("input");
+      filter.className = "tweak-filter";
+      filter.type = "search";
+      filter.placeholder = text.filterTweaks;
+      filter.setAttribute("aria-label", text.filterTweaks + " · " + name);
+      packages.setAttribute("data-scroll", "");
+      packages.tabIndex = 0;
+      packages.setAttribute("aria-label", name + " · " + text.tweaks(rows.length));
+      filter.addEventListener("input", () => {
+        const query = filter.value.trim().toLowerCase();
+        let found = false;
+        for (const { row, keywords } of rows) {
+          row.hidden = !keywords.includes(query);
+          if (!row.hidden) found = true;
+        }
+        packages.hidden = !found;
+        emptyMessage.hidden = found;
+        packages.scrollTop = 0;
+      });
+      body.append(filter);
+    }
+    body.append(packages, emptyMessage);
+  }
+  body.append(sourceLink);
 }
 
 function renderDirectory() {
@@ -164,10 +272,16 @@ async function copyUrl(button, field) {
 
 async function loadSources() {
   try {
-    const response = await fetch("./README.md");
+    const [response, metadata] = await Promise.all([
+      fetch("./README.md"),
+      fetch("./catalog.json")
+        .then((catalogResponse) => catalogResponse.ok ? catalogResponse.json() : {})
+        .catch(() => ({})),
+    ]);
     if (!response.ok) throw new Error("README request failed");
     sources = parseSources(await response.text());
     if (sources.length === 0) throw new Error("No source links found");
+    catalog = metadata;
     loadState = "ready";
     search.disabled = false;
   } catch {
