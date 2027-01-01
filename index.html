@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1210">
-  <meta name="description" content="Danh mục nguồn tweak cho jinsb, có tìm kiếm và sao chép URL.">
+  <meta name="description" content="Find tweaks and sources for jinsb and copy source URLs.">
   <title>jinsb sources</title>
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
@@ -16,9 +16,9 @@
     <div class="shell topbar-inner">
       <a class="brand" href="./" aria-label="jinsb sources"><span class="brand-mark" aria-hidden="true">⌘</span> jinsb<span class="brand-secondary">/sources</span></a>
       <div class="top-actions">
-        <div class="languages" id="languages" role="group" aria-label="Ngôn ngữ">
-          <button type="button" lang="vi" data-lang="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button>
-          <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        <div class="languages" id="languages" role="group" aria-label="Language">
+          <button type="button" lang="vi" data-lang="vi" aria-label="Tiếng Việt" aria-pressed="false">VI</button>
+          <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
         </div>
         <a class="github" href="https://github.com/wuaan204/jinsb-sources">GitHub <span aria-hidden="true">↗</span></a>
       </div>
@@ -27,9 +27,9 @@
   <main class="shell">
     <section class="hero" aria-labelledby="title">
       <div class="hero-copy">
-        <h1 id="title"><span data-text="heroLead">Nguồn tweak</span><br><em data-text="heroAccent">cho jinsb.</em></h1>
-        <p data-text="intro">Tìm source, sao chép link và thêm vào jinsb.</p>
-        <a class="hero-link" href="#directory"><span data-text="browse">Xem danh sách</span><span aria-hidden="true">↓</span></a>
+        <h1 id="title"><span data-text="heroLead">Tweak sources</span><br><em data-text="heroAccent">for jinsb.</em></h1>
+        <p data-text="intro">Find a source, copy its URL, and add it to jinsb.</p>
+        <a class="hero-link" href="#directory"><span data-text="browse">Browse sources</span><span aria-hidden="true">↓</span></a>
       </div>
       <div class="hero-art" aria-hidden="true">
         <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
@@ -41,23 +41,23 @@
     <section class="directory" id="directory" aria-labelledby="directory-title">
       <div class="directory-heading">
         <div>
-          <h2 id="directory-title" data-text="directory">Danh sách nguồn</h2>
-          <p id="count" role="status">Đang tải danh sách…</p>
+          <h2 id="directory-title" data-text="directory">Source directory</h2>
+          <p id="count" role="status">Loading sources…</p>
         </div>
         <label class="search">
           <span class="search-icon" aria-hidden="true"></span>
-          <span class="visually-hidden" data-text="search">Tìm tweak, nguồn hoặc URL</span>
-          <input id="search" type="search" placeholder="Tìm tweak, nguồn hoặc URL" autocomplete="off" disabled>
+          <span class="visually-hidden" data-text="search">Search tweaks, sources, or URLs</span>
+          <input id="search" type="search" placeholder="Search tweaks, sources, or URLs" autocomplete="off" disabled>
         </label>
       </div>
       <section class="tweak-results" id="tweak-results" aria-labelledby="tweak-results-title" hidden>
-        <h3 id="tweak-results-title" data-text="tweakResults">Tweak tìm thấy</h3>
+        <h3 id="tweak-results-title" data-text="tweakResults">Matching tweaks</h3>
         <ul class="tweak-result-list" id="tweak-result-list"></ul>
       </section>
       <ul class="source-grid" id="sources"></ul>
       <p class="empty" id="empty" hidden></p>
       <div id="notification" class="notification" role="status"></div>
-      <noscript><p class="empty">Mở danh sách trên <a href="https://github.com/wuaan204/jinsb-sources#readme">GitHub</a>.</p></noscript>
+      <noscript><p class="empty">Browse the source list in the <a href="https://github.com/wuaan204/jinsb-sources/blob/main/README.en.md">English README</a>.</p></noscript>
     </section>
   </main>
   <footer class="shell footer">
