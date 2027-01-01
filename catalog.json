@@ -100,7 +100,7 @@
   "https://jinsb.killed.wtf/": {    "manifest": "https://jinsb.killed.wtf/",
     "credit": {"publisher":"killed.wtf"},
     "packages": [
-      {"name":"Gravity","version":"1.0.37","section":"Home Screen","author":"killed.wtf"},
+      {"name":"Gravity","version":"1.0.38","section":"Home Screen","author":"killed.wtf"},
       {"name":"BrowserRedirect","version":"1.1.2","section":"Browser"}
     ]
   },
@@ -135,7 +135,7 @@
     "packages": [
       {"name":"DockPlus","version":"1.0.1","section":"Dock","author":"cla33ic"},
       {"name":"LockIcon","version":"1.3","section":"Lock Screen","author":"cla33ic"},
-      {"name":"LockLyrics (beta)","version":"0.9.1","section":"Lock Screen","author":"cla33ic"}
+      {"name":"LockLyrics (beta)","version":"0.9.2","section":"Lock Screen","author":"cla33ic"}
     ]
   },
   "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main": {    "manifest": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json",
@@ -144,9 +144,9 @@
       {"name":"BS Activador","version":"1.5.3","section":"System","author":"BS, Jond_ie"},
       {"name":"AppData Panel","version":"1.0.0","section":"Home Screen","author":"BS, Jond_ie"},
       {"name":"Atajos en silencio","version":"1.0.0","section":"Notifications","author":"BS"},
-      {"name":"BSQuickCC","version":"1.2.0","section":"System","author":"BS"},
       {"name":"Captura silenciosa","version":"1.0.0","section":"System","author":"BS"},
       {"name":"Cerrar todo","version":"1.0.1","section":"System","author":"BS"},
+      {"name":"BS Detective (temporal)","version":"1.0.0","section":"System","author":"BS"},
       {"name":"Scroll automático","version":"2.3.0","section":"System","author":"BS"}
     ]
   },
