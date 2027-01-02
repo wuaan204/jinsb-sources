@@ -1,5 +1,21 @@
 [
   {
+    "source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
+    "name": "SnapperLite",
+    "id": "com.alaaya.snapperlite",
+    "previousVersion": "2.1.1",
+    "version": "2.1.2",
+    "observedAt": "2027-01-02T07:33:57.987Z"
+  },
+  {
+    "source": "https://jinsb.mommy.wiki/",
+    "name": "Lunajin",
+    "id": "com.skylo.lunajin",
+    "previousVersion": "0.4.1",
+    "version": "0.5.2",
+    "observedAt": "2027-01-02T07:33:57.987Z"
+  },
+  {
     "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
     "name": "NoIslandActivities 🏝️",
     "id": "com.nightvibes33.noisland",
@@ -833,20 +849,6 @@
     "name": "CraneLite",
     "previousVersion": "1.0.13",
     "version": "1.0.14",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://repo.ya-ebal.mom/",
-    "name": "LineageQS",
-    "previousVersion": "0.3",
-    "version": "0.4",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jinsb.killed.wtf/",
-    "name": "Gravity",
-    "previousVersion": "1.0.38",
-    "version": "1.0.46",
     "observedAt": "2027-01-01T23:17:17.000Z"
   }
 ]

@@ -19,7 +19,7 @@
       {"name":"IslandPets","version":"1.1","section":"Dynamic Island","id":"com.alaaya.islandpets","author":"Alaaaya","note":{"en":"Adds draggable Shimeji-style pets that walk, climb, and hang from Dynamic Island.","vi":"Thêm thú cưng kiểu Shimeji có thể kéo thả, đi lại, leo và treo mình trên Dynamic Island."}},
       {"name":"CraneLite+","version":"1.1.2","section":"Utilities","id":"com.alaaya.craneliteplus","author":"Alaaaya","note":{"en":"Adds separate local data profiles per app, with PIN locks and backups.","vi":"Tạo nhiều hồ sơ dữ liệu riêng cho mỗi ứng dụng, có khóa PIN và sao lưu."}},
       {"name":"InstaAuto","version":"1.0.0","section":"Apps","id":"com.alaaya.instaauto","author":"Alaaaya","note":{"en":"Automatically translates the Instagram interface into Arabic.","vi":"Tự động dịch giao diện Instagram sang tiếng Ả Rập."}},
-      {"name":"SnapperLite","version":"2.1.1","section":"Utilities","id":"com.alaaya.snapperlite","author":"Alaaaya","note":{"en":"Crop, pin, or share screenshots, extract text, and scan QR codes.","vi":"Cắt, ghim hoặc chia sẻ ảnh chụp màn hình, nhận dạng chữ và quét mã QR."}}
+      {"name":"SnapperLite","version":"2.1.2","section":"Utilities","id":"com.alaaya.snapperlite","author":"Alaaaya","note":{"en":"Crop, pin, or share screenshots, extract text, and scan QR codes.","vi":"Cắt, ghim hoặc chia sẻ ảnh chụp màn hình, nhận dạng chữ và quét mã QR."}}
     ]
   },
   "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json": {    "manifest": "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json",
@@ -51,7 +51,7 @@
     "packages": [
       {"name":"Atria Lite","version":"0.4","section":"Home Screen","id":"com.skylo.atrialite","author":"Skylo","note":{"en":"Customizes the Home Screen grid, icon sizes, margins, Dock, and labels.","vi":"Tùy chỉnh lưới, kích thước biểu tượng, lề, Dock và nhãn trên màn hình chính."}},
       {"name":"BatteryBuddy","version":"0.2","section":"Status Bar","id":"com.skylo.batterybuddy","author":"Alexandra (Traurige), Neil Sardesai; port: Skylo","note":{"en":"Adds a face to the battery icon that changes with charge level.","vi":"Thêm khuôn mặt vào biểu tượng pin và đổi biểu cảm theo mức pin."}},
-      {"name":"Lunajin","version":"0.4.1","section":"Lock Screen","id":"com.skylo.lunajin","author":"Skylo","note":{"en":"Adds a compact Lock Screen clock with date, battery, and custom text.","vi":"Thêm đồng hồ gọn trên màn hình khóa cùng ngày, mức pin và chữ tùy chọn."}},
+      {"name":"Lunajin","version":"0.5.2","section":"Lock Screen","id":"com.skylo.lunajin","author":"Skylo","note":{"en":"Adds a compact Lock Screen clock with date, battery, and custom text.","vi":"Thêm đồng hồ gọn trên màn hình khóa cùng ngày, mức pin và chữ tùy chọn."}},
       {"name":"Shimeji","version":"0.12","section":"Home Screen","id":"com.skylo.sproutling","author":"Skylo","note":{"en":"Adds a tiny animated pet to your Home Screen and supports custom Shimeji packs.","vi":"Thêm thú cưng chuyển động trên màn hình chính và hỗ trợ bộ Shimeji tùy chọn."}}
     ]
   },
