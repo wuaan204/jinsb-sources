@@ -1,10 +1,14 @@
 import { readFile, rename, writeFile } from "node:fs/promises";
+import { collectUpdates } from "./catalog-updates.mjs";
 
 const catalogPath = "catalog.json";
+const updatesPath = "updates.json";
 const maxManifestBytes = 8 * 1024 * 1024;
 const readme = await readFile("README.md", "utf8");
 const previousText = await readFile(catalogPath, "utf8");
 const previous = JSON.parse(previousText);
+const previousUpdatesText = await readFile(updatesPath, "utf8");
+const previousUpdates = JSON.parse(previousUpdatesText);
 const sources = [...new Set([...readme.matchAll(/^### \[[^\]\r\n]+\]\((https:\/\/[^\s)]+)\)\r?$/gm)]
   .map((match) => match[1]))];
 
@@ -97,11 +101,12 @@ async function refreshSource(url) {
       const packages = data.packages.map((item) => {
         const name = clean(item?.name, 220);
         if (!name) throw new Error("Manifest has a package without a name.");
+        const id = clean(item.id, 160);
         const version = clean(String(item.version ?? ""), 50);
         const section = clean(item.section, 100);
         const author = authorName(item.author);
         const note = notes.get(JSON.stringify([name, version]));
-        return { name, version, section, ...(author && { author }), ...(note && { note }) };
+        return { name, version, section, ...(id && { id }), ...(author && { author }), ...(note && { note }) };
       });
       return { manifest: candidate, credit: getCredit(source, data), packages };
     } catch {
@@ -131,10 +136,14 @@ const serialized = entries.map(([url, { manifest, credit, packages }]) => [
   (packages.length ? "\n    " : "") + "]\n  }",
 ].join("")).join(",\n");
 
-const updated = "{\n" + serialized + "\n}\n";
-if (updated !== previousText) {
-  await writeFile(catalogPath + ".tmp", updated);
-  await rename(catalogPath + ".tmp", catalogPath);
+async function writeIfChanged(path, before, after) {
+  if (before === after) return;
+  await writeFile(path + ".tmp", after);
+  await rename(path + ".tmp", path);
 }
+
+const updates = collectUpdates(previous, Object.fromEntries(entries), previousUpdates, new Date());
+await writeIfChanged(updatesPath, previousUpdatesText, JSON.stringify(updates, null, 2) + "\n");
+await writeIfChanged(catalogPath, previousText, "{\n" + serialized + "\n}\n");
 console.log("Catalog contains %d packages across %d sources.",
   entries.reduce((total, [, entry]) => total + entry.packages.length, 0), entries.length);

@@ -8,8 +8,8 @@
   <title>jinsb sources</title>
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
-  <link rel="stylesheet" href="./styles.css?v=kofi-1">
-  <script src="./site.js?v=kofi-1" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=tweak-tools-1">
+  <script src="./site.js?v=tweak-tools-1" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -59,10 +59,22 @@
           <input id="search" type="search" placeholder="Search tweaks, sources, or URLs" autocomplete="off" disabled>
         </label>
       </div>
+      <div class="search-share" id="search-share" hidden>
+        <button type="button" class="copy" id="copy-search-link">
+          <span class="copy-icon" aria-hidden="true"></span><span data-text="shareSearch">Copy search link</span>
+        </button>
+        <label class="visually-hidden" for="shared-search-url" data-text="shareUrl">Search link</label>
+        <input id="shared-search-url" class="shared-search-url" type="text" readonly hidden>
+      </div>
       <section class="tweak-results" id="tweak-results" aria-labelledby="tweak-results-title" hidden>
         <h3 id="tweak-results-title" data-text="tweakResults">Matching tweaks</h3>
         <ul class="tweak-result-list" id="tweak-result-list"></ul>
       </section>
+      <details class="recent-updates" id="recent-updates" hidden>
+        <summary data-text="recentUpdates">Recently updated</summary>
+        <p class="details-note" data-text="updateTiming">Times show when changes were detected during a catalog sync.</p>
+        <ul class="tweak-result-list" id="recent-update-list"></ul>
+      </details>
       <ul class="source-grid" id="sources"></ul>
       <p class="empty" id="empty" hidden></p>
       <div id="notification" class="notification" role="status"></div>
@@ -79,7 +91,12 @@
         <strong class="tweak-result-name"></strong>
         <span class="tweak-result-version"></span>
       </div>
-      <button class="tweak-result-source" type="button"></button>
+      <div class="tweak-result-actions">
+        <button class="tweak-result-source" type="button"></button>
+        <button class="copy tweak-result-copy" type="button" command="--copy">
+          <span class="copy-icon" aria-hidden="true"></span><span class="copy-label"></span>
+        </button>
+      </div>
     </li>
   </template>
   <template id="source-template">

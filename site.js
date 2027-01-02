@@ -11,6 +11,12 @@ const messages = {
     languages: "Ngôn ngữ",
     search: "Tìm tweak, nguồn hoặc URL",
     tweakResults: "Tweak tìm thấy",
+    recentUpdates: "Mới cập nhật",
+    updateTiming: "Thời gian hiển thị là lúc web ghi nhận thay đổi khi đồng bộ.",
+    newTweak: "Mới",
+    copySource: "Sao chép nguồn",
+    shareSearch: "Sao chép link tìm kiếm",
+    shareUrl: "Link tìm kiếm",
     fromSource: "Nguồn",
     openTweak: (tweak, source) => "Xem " + tweak + " trong " + source,
     open: "Mở",
@@ -44,6 +50,12 @@ const messages = {
     languages: "Language",
     search: "Search tweaks, sources, or URLs",
     tweakResults: "Matching tweaks",
+    recentUpdates: "Recently updated",
+    updateTiming: "Times show when changes were detected during a catalog sync.",
+    newTweak: "New",
+    copySource: "Copy source",
+    shareSearch: "Copy search link",
+    shareUrl: "Search link",
     fromSource: "Source",
     openTweak: (tweak, source) => "View " + tweak + " in " + source,
     open: "Open",
@@ -77,6 +89,11 @@ const template = document.querySelector("#source-template");
 const tweakResults = document.querySelector("#tweak-results");
 const tweakResultList = document.querySelector("#tweak-result-list");
 const tweakResultTemplate = document.querySelector("#tweak-result-template");
+const searchShare = document.querySelector("#search-share");
+const shareButton = document.querySelector("#copy-search-link");
+const sharedUrl = document.querySelector("#shared-search-url");
+const recentPanel = document.querySelector("#recent-updates");
+const recentList = document.querySelector("#recent-update-list");
 const notification = document.querySelector("#notification");
 const languageGroup = document.querySelector("#languages");
 const languageButtons = languageGroup.querySelectorAll("button");
@@ -85,6 +102,7 @@ const languagePreferenceKey = "jinsb-sources.language";
 let language = document.documentElement.lang;
 let sources = [];
 let catalog = {};
+let recentUpdates = [];
 const openDetails = new Set();
 let loadState = "loading";
 let searchTimer;
@@ -284,23 +302,61 @@ function openTweakResult({ source, tweak, index }) {
   }
 }
 
+function createTweakResult(match, text) {
+  const { source, tweak } = match;
+  const row = tweakResultTemplate.content.cloneNode(true);
+  row.querySelector(".tweak-result-name").textContent = tweak.name;
+  row.querySelector(".tweak-result-version").textContent = tweak.version;
+  const button = row.querySelector(".tweak-result-source");
+  const label = text.fromSource + " · " + source.name;
+  button.textContent = label;
+  button.setAttribute("aria-label", label + ". " + text.openTweak(tweak.name, source.name));
+  button.addEventListener("click", () => openTweakResult(match));
+
+  const copyButton = row.querySelector(".tweak-result-copy");
+  copyButton.querySelector(".copy-label").textContent = text.copySource;
+  copyButton.setAttribute("aria-label", text.copySource + " · " + source.name);
+  copyButton.setAttribute("commandfor", "source-url-" + source.number);
+  return row;
+}
+
 function renderTweakResults(matches, text) {
-  const rows = document.createDocumentFragment();
-  for (const match of matches) {
-    const { source, tweak } = match;
-    const row = tweakResultTemplate.content.cloneNode(true);
-    row.querySelector(".tweak-result-name").textContent = tweak.name;
-    row.querySelector(".tweak-result-version").textContent = tweak.version;
-    const button = row.querySelector(".tweak-result-source");
-    const label = text.fromSource + " · " + source.name;
-    button.textContent = label;
-    button.setAttribute("aria-label", label + ". " + text.openTweak(tweak.name, source.name));
-    button.addEventListener("click", () => openTweakResult(match));
-    rows.append(row);
-  }
-  tweakResultList.replaceChildren(rows);
+  tweakResultList.replaceChildren(...matches.map((match) => createTweakResult(match, text)));
   tweakResultList.scrollTop = 0;
   tweakResults.hidden = matches.length === 0;
+}
+
+function renderRecentUpdates(text) {
+  const byUrl = new Map(sources.map((source) => [source.url, source]));
+  const dateFormat = new Intl.DateTimeFormat(language, { dateStyle: "short", timeStyle: "short" });
+  const rendered = new Set();
+  const rows = [];
+  for (const update of recentUpdates) {
+    const source = byUrl.get(update.source);
+    if (!source) continue;
+    const packages = catalog[source.url]?.packages ?? [];
+    const index = packages.findIndex((tweak) => update.id && tweak.id
+      ? update.id === tweak.id
+      : update.name === tweak.name);
+    const tweak = packages[index];
+    const key = source.number + ":" + index;
+    if (!tweak || tweak.version !== update.version || rendered.has(key)) continue;
+    rendered.add(key);
+
+    const row = createTweakResult({ source, tweak, index }, text);
+    const version = row.querySelector(".tweak-result-version");
+    version.textContent = update.previousVersion
+      ? update.previousVersion + " → " + update.version
+      : [text.newTweak, update.version].filter(Boolean).join(" · ");
+    const time = document.createElement("time");
+    time.dateTime = update.observedAt;
+    time.textContent = dateFormat.format(new Date(update.observedAt));
+    row.querySelector(".tweak-result-title").append(time);
+    rows.push(row);
+    if (rows.length === 20) break;
+  }
+  recentList.replaceChildren(...rows);
+  recentPanel.hidden = rows.length === 0;
 }
 
 function renderDirectory() {
@@ -326,11 +382,19 @@ function renderDirectory() {
     return;
   }
 
-  const { matchingSources, matches } = matchDirectory(normalizeSearch(search.value), sources, catalog);
+  const query = normalizeSearch(search.value);
+  const { matchingSources, matches } = matchDirectory(query, sources, catalog);
+  searchShare.hidden = !query;
+  sharedUrl.hidden = true;
   renderTweakResults(matches, text);
   const cards = document.createDocumentFragment();
   matchingSources.forEach((source) => cards.append(createCard(source, text)));
   list.append(cards);
+  if (query) {
+    recentPanel.hidden = true;
+  } else {
+    renderRecentUpdates(text);
+  }
   const sourceCount = text.count(matchingSources.length, sources.length);
   count.textContent = matches.length ? text.tweaks(matches.length) + " · " + sourceCount : sourceCount;
   empty.textContent = text.empty;
@@ -373,6 +437,7 @@ async function copyUrl(button, field) {
     message = text.copied;
     copied = true;
   } catch {
+    field.hidden = false;
     field.focus({ preventScroll: true });
     field.select();
     message = text.copyError;
@@ -395,16 +460,20 @@ async function loadSources() {
   const revision = document.documentElement.dataset.catalogRevision;
   const query = revision && revision !== "local" ? "?v=" + encodeURIComponent(revision) : "";
   try {
-    const [response, metadata] = await Promise.all([
+    const [response, metadata, updates] = await Promise.all([
       fetch("./README.md" + query, { cache: "no-cache" }),
       fetch("./catalog.json" + query, { cache: "no-cache" })
         .then((catalogResponse) => catalogResponse.ok ? catalogResponse.json() : {})
         .catch(() => ({})),
+      fetch("./updates.json" + query, { cache: "no-cache" })
+        .then((updatesResponse) => updatesResponse.ok ? updatesResponse.json() : [])
+        .catch(() => []),
     ]);
     if (!response.ok) throw new Error("README request failed");
     sources = parseSources(await response.text()).map((source, number) => ({ ...source, number }));
     if (sources.length === 0) throw new Error("No source links found");
     catalog = metadata;
+    recentUpdates = Array.isArray(updates) ? updates : [];
     loadState = "ready";
     search.disabled = false;
   } catch {
@@ -418,13 +487,20 @@ if ("CommandEvent" in window) {
     if (event.command === "--copy") copyUrl(event.source, event.target);
   }, true);
 } else {
-  list.addEventListener("click", (event) => {
+  document.querySelector("#directory").addEventListener("click", (event) => {
     const button = event.target.closest('button[command="--copy"]');
     const field = button && document.getElementById(button.getAttribute("commandfor"));
     if (!event.defaultPrevented && field) copyUrl(button, field);
   });
 }
 
+shareButton.addEventListener("click", () => {
+  const link = new URL(".", window.location.href);
+  link.searchParams.set("q", search.value.trim());
+  link.hash = "directory";
+  sharedUrl.value = link.href;
+  copyUrl(shareButton, sharedUrl);
+});
 search.addEventListener("input", () => {
   clearTimeout(searchTimer);
   searchTimer = setTimeout(renderDirectory, 150);
@@ -440,5 +516,6 @@ for (const button of languageButtons) {
     }
   });
 }
+search.value = new URLSearchParams(window.location.search).get("q") ?? "";
 restoreLanguage();
 loadSources();

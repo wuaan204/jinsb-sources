@@ -1,0 +1,842 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json",
+    "name": "LockLyrics",
+    "previousVersion": "1.0.1",
+    "version": "1.1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/",
+    "name": "GlassBadge",
+    "previousVersion": "2.0",
+    "version": "2.1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Gán cử chỉ BS Activador · 手势动作绑定",
+    "previousVersion": "1.6.2",
+    "version": "1.7.0",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Ẩn huy hiệu kính Badge Hider · 隐藏/玻璃角标",
+    "previousVersion": "2.0",
+    "version": "2.1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Dòng biểu ngữ (Alpha) Banner Flux (Alpha) · 横幅通量（Alpha）",
+    "previousVersion": "0.1.6",
+    "version": "0.1.11",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "BatteryGIF BatteryGIF · 电池动图",
+    "previousVersion": "1.0.0",
+    "version": "1.0.3",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Hiệu ứng nở thông báo Bloom · 通知光晕花开",
+    "previousVersion": "2.1.2-zh1",
+    "version": "2.2.0-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "BlurTune BlurTune · 模糊调节",
+    "previousVersion": "0.1.31",
+    "version": "0.1.32-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Bong bóng chat nổi ChatHeads · 悬浮聊天",
+    "previousVersion": "1.8.19",
+    "version": "1.8.20",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Dock trong suốt ClearDock · 透明程序坞",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Kiểu trung tâm điều khiển · Trung tâm điều khiển góc tròn iOS 18 V2 · Trung tâm điều khiển V2.0 Control Center Style · iOS 18 Rounded Corner Control Center V2 · Control Center V2.0 · 控制中心样式 · iOS 18 圆角控制中心 V2 · Control C",
+    "previousVersion": "2.0.0-zh1",
+    "version": "2.0.17-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Làm mờ Dock Dock Frosted Blur · Dock 毛玻璃",
+    "previousVersion": "1.0.17",
+    "version": "1.0.18-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Tăng cường Dock DockPlus · 程序坞增强",
+    "previousVersion": "1.0.1-zh1",
+    "version": "1.1-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Hình nền động Drift · 动态壁纸",
+    "previousVersion": "1.2.1-zh1",
+    "version": "1.2.2-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Video chuyển cảnh khoá Drift Clips · Drift 锁屏过渡视频",
+    "previousVersion": "1.1.1-zh1",
+    "version": "1.1.2-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "DuoBar cung tròn pin DuoBar · 圆弧电量状态栏",
+    "previousVersion": "1.1.20-zh1",
+    "version": "1.1.22",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Nhạc thanh bên EdgeMusic · 侧边栏音乐播放器",
+    "previousVersion": "1.4.0",
+    "version": "1.4.1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Bảng tiện ích thanh bên EdgeQuickPanel · 侧边全能效率面板",
+    "previousVersion": "1.5.0",
+    "version": "1.8.0",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Đồng hồ màn hình khóa ·Ngày thịnh vượng Lock screen clock·Prosperous date · 锁屏时钟 · 繁华日期",
+    "previousVersion": "2.0.0-zh1",
+    "version": "2.0.1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Lời bài hát đảo thông minh Dynamic Island Lyrics · 灵动岛歌词",
+    "previousVersion": "0.46.0",
+    "version": "0.74.0",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Mờ tên icon LabelFade · 图标名称淡化",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Chặn popup beta NoBetaBanner · 屏蔽测试版更新弹窗",
+    "previousVersion": "1.4-zh1",
+    "version": "1.5-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Ẩn chấm trang NoPageDots · 隐藏页面圆点",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Chặn thông báo & ẩn riêng tư NotifShield · 通知降噪与锁屏隐私盾",
+    "previousVersion": "1.0.0",
+    "version": "1.1.0",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Giây thanh trạng thái Seconds · 状态栏秒数",
+    "previousVersion": "0.2.2-zh1",
+    "version": "0.4.0-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Dock bên cạnh SideDock · 侧边程序坞",
+    "previousVersion": "2.4-zh1",
+    "version": "2.5-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Tuyết rơi màn hình SnowTweak · 桌面飘雪",
+    "previousVersion": "0.1.0-alpha.11-zh1",
+    "version": "2.0.0-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Hình nền video Video Wallpaper · 视频壁纸",
+    "previousVersion": "1.4-zh1",
+    "version": "1.12-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Viên nang thanh trạng thái · Viên nang tín hiệu pin · Viên nang Volt Status Bar Capsule · Battery Signal Capsule · Volt Capsule · 状态栏胶囊 · 电量信号胶囊 · Volt Capsule",
+    "previousVersion": "0.1.11-zh1",
+    "version": "0.1.13-zh1",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Bỏ popup dán No Paste Popup · 去粘贴弹窗 NoPaste",
+    "previousVersion": "1.0.0",
+    "version": "1.1.0",
+    "observedAt": "2027-01-02T06:28:58.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
+    "name": "InstaAuto",
+    "previousVersion": null,
+    "version": "1.0.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "Duo27",
+    "previousVersion": null,
+    "version": "1.0.5",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://repo.ya-ebal.mom/",
+    "name": "Animation Speed",
+    "previousVersion": null,
+    "version": "0.1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://repo.ya-ebal.mom/",
+    "name": "Classic Home Bar",
+    "previousVersion": null,
+    "version": "0.1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://repo.ya-ebal.mom/",
+    "name": "noglass",
+    "previousVersion": null,
+    "version": "0.1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://repo.rin.pink/jinsb/",
+    "name": "BatteryGIF",
+    "previousVersion": "1.0.0",
+    "version": "1.0.3",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "Axon27",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "Barmoji Reborn",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json",
+    "name": "WeatherTime",
+    "previousVersion": "2.0",
+    "version": "2.0.2",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main",
+    "name": "BSTouch",
+    "previousVersion": null,
+    "version": "1.6.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/elixss/jinsb-source/main/public",
+    "name": "SmoothEnabler",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "0xClip 0xClip · 0xClip",
+    "previousVersion": null,
+    "version": "1.2",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Dữ liệu ứng dụng AppData · 应用数据",
+    "previousVersion": "1.2.7-zh1",
+    "version": "1.2.8",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Màn hình chính Atria được sắp xếp hợp lý Atria home screen streamlined · Atria 主屏幕精简",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "sợi trục27 Axon27 · 轴突27",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Gán cử chỉ BS Activador · 手势动作绑定",
+    "previousVersion": "1.5.3-zh1",
+    "version": "1.6.2",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Chi tiết pin BVN • Battery Details · 电池详情",
+    "previousVersion": null,
+    "version": "1.0.1-zh2",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Cử chỉ quay lại Backdrop · 返回手势",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Ẩn huy hiệu kính Badge Hider · 隐藏/玻璃角标",
+    "previousVersion": "1.8-zh1",
+    "version": "2.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Biểu ngữ rơi BannerDrop · 横幅掉落",
+    "previousVersion": null,
+    "version": "1.0.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Dòng biểu ngữ (Alpha) Banner Flux (Alpha) · 横幅通量（Alpha）",
+    "previousVersion": null,
+    "version": "0.1.6",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Barmoji tái sinh Barmoji Reborn · 巴莫吉重生",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "BlurTune BlurTune · 模糊调节",
+    "previousVersion": null,
+    "version": "0.1.31",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Thẻ Solo Việt Solo Duo Cards · 越南 Solo · 卡片",
+    "previousVersion": null,
+    "version": "0.3.10",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "HUD trung tâm điều khiển ControlCenterHUD · 控制中心 HUD",
+    "previousVersion": null,
+    "version": "1.3.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Bản đồ chọn khung · Clippa Frame selection map · Clippa · 框选贴图 · Clippa",
+    "previousVersion": null,
+    "version": "1.0.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Kiểu trung tâm điều khiển · Trung tâm điều khiển góc tròn iOS 18 V2 · Trung tâm điều khiển V2.0 Control Center Style · iOS 18 Rounded Corner Control Center V2 · Control Center V2.0 · 控制中心样式 · iOS 18 圆角控制中心 V2 · Control C",
+    "previousVersion": null,
+    "version": "2.0.0-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Nhân bản ứng dụng CraneLite · 应用多开容器",
+    "previousVersion": "1.0.13-zh1",
+    "version": "1.0.14",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Hình nền động Drift · 动态壁纸",
+    "previousVersion": "1.0.8-zh1",
+    "version": "1.2.1-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Video chuyển cảnh khoá Drift Clips · Drift 锁屏过渡视频",
+    "previousVersion": "1.0.1-zh1",
+    "version": "1.1.1-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "DuoLeft DuoLeft · DuoLeft 左侧布局",
+    "previousVersion": null,
+    "version": "1.4",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Dễ dàng xem quảng cáo Easy to see ads · 易视看去广告",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Đồng hồ màn hình khóa ·Ngày thịnh vượng Lock screen clock·Prosperous date · 锁屏时钟 · 繁华日期",
+    "previousVersion": null,
+    "version": "2.0.0-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Lưới biểu tượng thư mục Folder icon grid · 文件夹图标网格",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Đổi icon app Icon Changer · 更换应用图标",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Đảo biểu tượng · Đảo biểu tượng Icon Island · IconIsland · 图标岛 · IconIsland",
+    "previousVersion": null,
+    "version": "2.0.2",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "InstaAuto InstaAuto · InstaAuto",
+    "previousVersion": null,
+    "version": "1.0.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Thoát và vào Đảo thông minh · IslandExit Exit and enter Smart Island · IslandExit · 退出收进灵动岛 · IslandExit",
+    "previousVersion": null,
+    "version": "1.0.8",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Quầng sáng đảo Island Glow · 灵动岛光晕",
+    "previousVersion": null,
+    "version": "0.2",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "BSKeyBoard BSKeyBoard · BS 键盘工具条",
+    "previousVersion": null,
+    "version": "2.1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Tắt hết app nền KillControl · 一键杀后台",
+    "previousVersion": "1.0-zh1",
+    "version": "2.1.0-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Lagoon Lagoon · Lagoon",
+    "previousVersion": null,
+    "version": "1.1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "LastLook Reborn LastLook Reborn · LastLook 重生",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Control Center kiểu cũ LegacyCC · 旧版控制中心",
+    "previousVersion": "1.7-zh1",
+    "version": "3.0-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "LineageQS LineageQS · LineageQS 快捷设置",
+    "previousVersion": null,
+    "version": "0.4",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Bật/tắt vị trí Location Toggle · 定位开关",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Chạm LockHTML LockHTML Touch · LockHTML 触摸",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Màn khoá iOS 15 Lock Screen 15 · iOS 15 锁屏",
+    "previousVersion": null,
+    "version": "0.1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Tắt hoạt động Island NoIslandActivities · 关闭灵动岛",
+    "previousVersion": "1.0.5",
+    "version": "1.0.6",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Mở khóa đồng hồ để tránh vô tình mở · NoFace Watch unlocking to prevent accidental opening · NoFace · 手表解锁防误开 · NoFace",
+    "previousVersion": null,
+    "version": "0.1.0-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Dấu trang máy tính để bàn không nhảy · NoJump Desktop bookmark zero jump · NoJump · 桌面书签零跳转 · NoJump",
+    "previousVersion": null,
+    "version": "1.0.1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Tự động cho phép thông báo Notifications automatically allowed · 通知自动允许",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Thông báo nảy NotifyPop · 通知弹出",
+    "previousVersion": null,
+    "version": "1.0.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Skyworth Smart Cloud loại bỏ quảng cáo Skyworth Smart Cloud removes advertising · 创维智慧云去广告",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Tiếng Trung giản thể của PowerApp PowerApp Simplified Chinese · PowerApp 简体中文化",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Huy hiệu nảy sáng Pulse · 角标脉冲",
+    "previousVersion": "0.1.22",
+    "version": "0.1.23-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Trình duyệt mặc định BrowserRedirect · 浏览器重定向",
+    "previousVersion": null,
+    "version": "1.1.4",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Thông báo ShortLook ShortLook Reborn · 锁屏短视",
+    "previousVersion": "1.1",
+    "version": "1.2-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "SmoothEnabler SmoothEnabler · 平滑启动器",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Đóng thẻ hút SuckClose · 卡片吸入关闭",
+    "previousVersion": null,
+    "version": "1.0.3",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Thẻ nảy khi mở SwitcherPop · 切换器弹出",
+    "previousVersion": null,
+    "version": "1.0.2",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Tốc độ mạng nổi TrollSpeed · TrollSpeed 网速",
+    "previousVersion": "1.0.0",
+    "version": "1.0.1-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Viên nang thanh trạng thái · Viên nang tín hiệu pin · Viên nang Volt Status Bar Capsule · Battery Signal Capsule · Volt Capsule · 状态栏胶囊 · 电量信号胶囊 · Volt Capsule",
+    "previousVersion": null,
+    "version": "0.1.11-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Menu văn bản được sắp xếp hợp lý Text menu streamlined · 文本菜单精简",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Nhật ký yêu cầu mạng Network request log · 网络请求日志",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Thời tiết màn khoá WeatherTime · 天气时间",
+    "previousVersion": "1.2.2",
+    "version": "2.0.2",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Weifeng đi quảng cáo Weifeng goes to advertising · 威锋去广告",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "XXTouch nhấn và giữ nút kích hoạt XXTouch long press trigger · XXTouch 长按触发",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Zeppelin trạng thái Zeppelin Reborn · Zeppelin 重生",
+    "previousVersion": "1.1",
+    "version": "1.2-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Lọc Tomato Clean · 番茄净化",
+    "previousVersion": "1.5-zh1",
+    "version": "1.6-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "Lọc Qimao Clean · 七猫净化",
+    "previousVersion": "1.2-zh1",
+    "version": "1.5.11-zh1",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/minhdepzai11200-hash/John-Herry-Repo/main/repo.json",
+    "name": "ĐóngMultitâche Close All Apps · 一键关闭",
+    "previousVersion": null,
+    "version": "1.8",
+    "observedAt": "2027-01-02T03:41:49.000Z"
+  },
+  {
+    "source": "https://repo.ya-ebal.mom/",
+    "name": "Lock Screen 15",
+    "previousVersion": null,
+    "version": "0.1",
+    "observedAt": "2027-01-01T23:33:32.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
+    "name": "CraneLite+",
+    "previousVersion": null,
+    "version": "1.1.2",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
+    "name": "Arabize - Instagram",
+    "previousVersion": null,
+    "version": "1.0.1",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "NoIslandActivities 🏝️",
+    "previousVersion": "1.0.5",
+    "version": "1.0.6",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "AppData",
+    "previousVersion": "1.2.7",
+    "version": "1.2.8",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "CraneLite",
+    "previousVersion": "1.0.13",
+    "version": "1.0.14",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://repo.ya-ebal.mom/",
+    "name": "LineageQS",
+    "previousVersion": "0.3",
+    "version": "0.4",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jinsb.killed.wtf/",
+    "name": "Gravity",
+    "previousVersion": "1.0.38",
+    "version": "1.0.46",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jinsb.killed.wtf/",
+    "name": "BrowserRedirect",
+    "previousVersion": "1.1.2",
+    "version": "1.1.4",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jinsb.killed.wtf/",
+    "name": "Carrier Override",
+    "previousVersion": null,
+    "version": "1.0.2",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "Carrier Name",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "Edge Glow",
+    "previousVersion": "1.0",
+    "version": "1.1",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "Icon Changer",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "Lagoon",
+    "previousVersion": null,
+    "version": "1.1",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "LastLook Reborn",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "Location Toggle",
+    "previousVersion": null,
+    "version": "1.0",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "ShortLook Reborn",
+    "previousVersion": null,
+    "version": "1.2",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  },
+  {
+    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
+    "name": "Slide to Unlock",
+    "previousVersion": null,
+    "version": "1.1",
+    "observedAt": "2027-01-01T23:17:17.000Z"
+  }
+]

@@ -10,6 +10,7 @@ on:
       - README.md
       - README.en.md
       - catalog.json
+      - updates.json
       - index.html
       - site.js
       - styles.css
@@ -40,10 +41,10 @@ jobs:
       - name: Refresh the source catalogs
         run: |
           node scripts/refresh-catalog.mjs
-          if ! git diff --quiet -- catalog.json; then
+          if ! git diff --quiet -- catalog.json updates.json; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add -- catalog.json
+            git add -- catalog.json updates.json
             git commit -m 'Refresh tweak catalog'
             git push origin HEAD:refs/heads/main
           fi
@@ -52,7 +53,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p _site
-          cp .nojekyll index.html site.js styles.css favicon.png apple-touch-icon.png github-mark.png README.md README.en.md catalog.json _site/
+          cp .nojekyll index.html site.js styles.css favicon.png apple-touch-icon.png github-mark.png README.md README.en.md catalog.json updates.json _site/
           revision="$(git rev-parse --short=12 HEAD)"
           sed -i "s/data-catalog-revision=\"local\"/data-catalog-revision=\"$revision\"/" _site/index.html
           grep -Fq "data-catalog-revision=\"$revision\"" _site/index.html

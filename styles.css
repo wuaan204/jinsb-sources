@@ -120,12 +120,18 @@ h2 { margin: 0; font-size: clamp(28px, 4vw, 43px); letter-spacing: -0.06em; line
 .search input::placeholder { color: var(--muted); opacity: 1; }
 .search-icon { position: absolute; top: 16px; left: 16px; width: 13px; aspect-ratio: 1; border: 1.5px solid var(--muted); border-radius: 50%; pointer-events: none; }
 .search-icon::after { content: ""; height: 6px; width: 1.5px; background: var(--muted); position: absolute; transform: rotate(-44deg); top: 9px; left: 11px; }
-.tweak-results { margin-block-end: 20px; padding: 13px 15px; border: 1px solid var(--border); border-radius: 13px; background: var(--panel); }
+.search-share { display: flex; flex-wrap: wrap; align-items: center; justify-content: end; gap: 8px; margin-block: -10px 14px; }
+.shared-search-url { inline-size: min(100%, 345px); min-height: 38px; padding-inline: 9px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--text); font: 12px var(--mono); }
+.tweak-results, .recent-updates { margin-block-end: 16px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 13px; background: var(--panel); }
+.recent-updates summary { padding: 4px 0; color: var(--accent); font-weight: 750; font-size: 14px; cursor: pointer; }
+.recent-updates[open] summary { margin-block-end: 8px; }
 .tweak-results h3 { margin: 0 0 6px; font-size: 15px; }
 .tweak-result-list { max-block-size: min(340px, 52vh); overflow-y: auto; list-style: none; margin: 0; padding: 0 5px 0 0; }
 .tweak-result { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 3px 12px; padding: 7px 3px; border-top: 1px solid var(--border); }
 .tweak-result-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 9px; min-inline-size: 0; overflow-wrap: anywhere; font-size: 14px; }
 .tweak-result-version { color: var(--muted); font: 12px var(--mono); }
+.tweak-result-title time { color: var(--muted); font-size: 11px; }
+.tweak-result-actions { display: flex; flex-wrap: wrap; gap: 6px; max-inline-size: 100%; }
 .tweak-result-source { max-inline-size: 100%; min-height: 34px; padding: 5px 9px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--accent); font-size: 13px; text-align: start; overflow-wrap: anywhere; }
 .tweak-result-source:hover { background: var(--panel-raised); }
 .source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 12px; padding: 0; margin: 0; list-style: none; }
