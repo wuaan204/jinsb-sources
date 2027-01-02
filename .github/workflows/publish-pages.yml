@@ -14,6 +14,7 @@ on:
       - index.html
       - site.js
       - styles.css
+      - 'scripts/**'
       - '*.png'
       - .nojekyll
 

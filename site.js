@@ -23,6 +23,7 @@ const messages = {
     details: "Chi tiết",
     tweaks: (total) => total + " tweak",
     catalogNote: "Danh sách từ manifest của nguồn.",
+    originalDescription: "Mô tả gốc",
     publisher: "Người duy trì",
     github: "Tài khoản GitHub",
     author: "Tác giả",
@@ -62,6 +63,7 @@ const messages = {
     details: "Details",
     tweaks: (total) => total + (total === 1 ? " tweak" : " tweaks"),
     catalogNote: "Package list from the source manifest.",
+    originalDescription: "Original description",
     publisher: "Maintained by",
     github: "GitHub account",
     author: "By",
@@ -175,6 +177,27 @@ function createCard({ name, url, number }, text) {
   return card;
 }
 
+function appendTweakDescription(container, tweak, text, displayLanguage) {
+  const localized = tweak.note?.[displayLanguage];
+  const source = tweak.note?.source;
+  const alternateLanguage = displayLanguage === "vi" ? "en" : "vi";
+  const fallback = !source && tweak.note?.[alternateLanguage];
+  if (!localized && !source && !fallback) return;
+
+  const paragraph = document.createElement("p");
+  paragraph.className = "tweak-note";
+  if (localized) {
+    paragraph.textContent = localized;
+  } else {
+    const original = document.createElement("span");
+    original.lang = fallback ? alternateLanguage : "";
+    original.dir = "auto";
+    original.textContent = source || fallback;
+    paragraph.append(text.originalDescription + " · ", original);
+  }
+  container.append(paragraph);
+}
+
 function renderDetails(body, entry, name, url, text, displayLanguage) {
   const note = document.createElement("p");
   note.className = "details-note";
@@ -212,13 +235,7 @@ function renderDetails(body, entry, name, url, text, displayLanguage) {
         byline.textContent = text.author + " · " + tweak.author;
         row.append(byline);
       }
-      const description = tweak.note?.[displayLanguage];
-      if (description) {
-        const paragraph = document.createElement("p");
-        paragraph.className = "tweak-note";
-        paragraph.textContent = description;
-        row.append(paragraph);
-      }
+      appendTweakDescription(row, tweak, text, displayLanguage);
       packages.append(row);
       return { row, keywords: normalizeSearch(row.textContent) };
     });
@@ -307,6 +324,7 @@ function createTweakResult(match, text) {
   const row = tweakResultTemplate.content.cloneNode(true);
   row.querySelector(".tweak-result-name").textContent = tweak.name;
   row.querySelector(".tweak-result-version").textContent = tweak.version;
+  appendTweakDescription(row.querySelector(".tweak-result-info"), tweak, text, language);
   const button = row.querySelector(".tweak-result-source");
   const label = text.fromSource + " · " + source.name;
   button.textContent = label;

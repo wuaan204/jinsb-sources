@@ -1,5 +1,6 @@
 import { readFile, rename, writeFile } from "node:fs/promises";
 import { collectUpdates } from "./catalog-updates.mjs";
+import { packageNote } from "./package-notes.mjs";
 
 const catalogPath = "catalog.json";
 const updatesPath = "updates.json";
@@ -9,6 +10,7 @@ const previousText = await readFile(catalogPath, "utf8");
 const previous = JSON.parse(previousText);
 const previousUpdatesText = await readFile(updatesPath, "utf8");
 const previousUpdates = JSON.parse(previousUpdatesText);
+const curatedNotes = JSON.parse(await readFile(new URL("./package-notes.json", import.meta.url), "utf8"));
 const sources = [...new Set([...readme.matchAll(/^### \[[^\]\r\n]+\]\((https:\/\/[^\s)]+)\)\r?$/gm)]
   .map((match) => match[1]))];
 
@@ -88,7 +90,8 @@ async function refreshSource(url) {
   const saved = previous[url];
   const notes = new Map((saved?.packages ?? [])
     .filter(({ note }) => note)
-    .map(({ name, version, note }) => [JSON.stringify([name, version]), note]));
+    .map(({ id, name, note }) => [id || name, note]));
+  const curated = new Map(Object.entries(curatedNotes[url] ?? {}));
   const guessed = new URL(source);
   guessed.pathname = guessed.pathname.replace(/\/+$/, "") + "/repo.json";
   const candidates = [...new Set([saved?.manifest, url, guessed.href].filter(Boolean))];
@@ -105,7 +108,7 @@ async function refreshSource(url) {
         const version = clean(String(item.version ?? ""), 50);
         const section = clean(item.section, 100);
         const author = authorName(item.author);
-        const note = notes.get(JSON.stringify([name, version]));
+        const note = packageNote(item.description, curated.get(id), notes.get(id || name));
         return { name, version, section, ...(id && { id }), ...(author && { author }), ...(note && { note }) };
       });
       return { manifest: candidate, credit: getCredit(source, data), packages };
@@ -114,7 +117,12 @@ async function refreshSource(url) {
     }
   }
   console.warn("Could not refresh %s. %s", url, saved ? "Keeping its previous catalog." : "No saved catalog.");
-  return saved;
+  if (saved) {
+    return { ...saved, packages: saved.packages.map((item) => {
+      const note = packageNote(undefined, curated.get(item.id), item.note);
+      return note ? { ...item, note } : item;
+    }) };
+  }
 }
 
 // Cap concurrency to avoid making every request at once.

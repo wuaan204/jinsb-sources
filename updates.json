@@ -1,5 +1,45 @@
 [
   {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "NoIslandActivities 🏝️",
+    "id": "com.nightvibes33.noisland",
+    "previousVersion": "1.0.6",
+    "version": "1.0.7",
+    "observedAt": "2027-01-02T07:21:28.909Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "NoTodayView 📅",
+    "id": "com.nightvibes33.notodayview",
+    "previousVersion": "1.0.5",
+    "version": "1.0.6",
+    "observedAt": "2027-01-02T07:21:28.909Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "AppData",
+    "id": "com.nightvibes33.appdata",
+    "previousVersion": "1.2.8",
+    "version": "1.2.9",
+    "observedAt": "2027-01-02T07:21:28.909Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "CraneLite",
+    "id": "com.nightvibes33.cranelite",
+    "previousVersion": "1.0.14",
+    "version": "1.0.15",
+    "observedAt": "2027-01-02T07:21:28.909Z"
+  },
+  {
+    "source": "https://jinsb.mommy.wiki/",
+    "name": "Lunajin",
+    "id": "com.skylo.lunajin",
+    "previousVersion": "0.3",
+    "version": "0.4.1",
+    "observedAt": "2027-01-02T07:21:28.909Z"
+  },
+  {
     "source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
     "name": "SnapperLite",
     "id": "com.alaaya.snapperlite",
@@ -807,41 +847,6 @@
     "name": "Gravity",
     "previousVersion": "1.0.38",
     "version": "1.0.46",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jinsb.killed.wtf/",
-    "name": "BrowserRedirect",
-    "previousVersion": "1.1.2",
-    "version": "1.1.4",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jinsb.killed.wtf/",
-    "name": "Carrier Override",
-    "previousVersion": null,
-    "version": "1.0.2",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
-    "name": "Carrier Name",
-    "previousVersion": null,
-    "version": "1.0",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
-    "name": "Edge Glow",
-    "previousVersion": "1.0",
-    "version": "1.1",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
-    "name": "Icon Changer",
-    "previousVersion": null,
-    "version": "1.0",
     "observedAt": "2027-01-01T23:17:17.000Z"
   }
 ]

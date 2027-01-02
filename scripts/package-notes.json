@@ -1,0 +1,191 @@
+{
+  "https://loberjailed.github.io/Lober26-Source/stable.json": {
+    "com.lober26.duobar.ring": {"en":"Adds a ring for battery, Wi-Fi, and cellular signal next to Dynamic Island.","vi":"Thêm vòng tròn báo pin, Wi-Fi và sóng di động cạnh Dynamic Island."},
+    "com.lober26.duobar.capsule": {"en":"Adds a pill for battery, Wi-Fi, and cellular signal next to Dynamic Island.","vi":"Thêm cụm báo pin, Wi-Fi và sóng di động hình viên thuốc cạnh Dynamic Island."},
+    "com.lober26.clockfix": {"en":"Keeps the two-line clock and date the same size when switching apps.","vi":"Giữ nguyên cỡ giờ và ngày của đồng hồ hai dòng khi chuyển ứng dụng."},
+    "com.lober26.dockplus": {"en":"Expands the standard iOS Dock to hold four to eight apps.","vi":"Mở rộng Dock mặc định của iOS để chứa từ 4 đến 8 ứng dụng."},
+    "com.lober26.anitime": {"en":"Shows the Lock Screen time with animated characters.","vi":"Hiển thị giờ trên màn hình khóa bằng các nhân vật chuyển động."}
+  },
+  "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json": {
+    "com.alaaya.dockmotion": {"en":"Adds a wobble, bounce, or pulse effect to the Dock.","vi":"Thêm hiệu ứng lắc, nảy hoặc nhấp nhô cho Dock."},
+    "com.alaaya.arcdock": {"en":"Fits more apps in the Dock and adds layouts, swipe controls, and animations.","vi":"Tăng số ứng dụng trong Dock và thêm bố cục, thao tác vuốt cùng hiệu ứng chuyển động."},
+    "com.alaaya.milkywaypro": {"en":"Adds 15 themes for MilkyWay floating windows.","vi":"Thêm 15 giao diện cho cửa sổ nổi MilkyWay."},
+    "com.alaaya.hidebar": {"en":"Hides the home indicator on the Lock Screen and optionally in apps and on the Home Screen.","vi":"Ẩn thanh Home trên màn hình khóa, có thể ẩn thêm trong ứng dụng và trên màn hình chính."},
+    "com.alaaya.islandpets": {"en":"Adds draggable Shimeji-style pets that walk, climb, and hang from Dynamic Island.","vi":"Thêm thú cưng kiểu Shimeji có thể kéo thả, đi lại, leo và treo mình trên Dynamic Island."},
+    "com.alaaya.craneliteplus": {"en":"Adds separate local data profiles per app, with PIN locks and backups.","vi":"Tạo nhiều hồ sơ dữ liệu riêng cho mỗi ứng dụng, có khóa PIN và sao lưu."},
+    "com.alaaya.instaauto": {"en":"Automatically translates the Instagram interface into Arabic.","vi":"Tự động dịch giao diện Instagram sang tiếng Ả Rập."},
+    "com.alaaya.snapperlite": {"en":"Crop, pin, or share screenshots, extract text, and scan QR codes.","vi":"Cắt, ghim hoặc chia sẻ ảnh chụp màn hình, nhận dạng chữ và quét mã QR."}
+  },
+  "https://raw.githubusercontent.com/rAze-ux/Hvrizxn/main/jinsb_source/public/repo.json": {
+    "hvrizxn.animeclock": {"en":"Adds an anime-style Lock Screen clock that updates every second.","vi":"Thêm đồng hồ phong cách anime trên màn hình khóa, cập nhật mỗi giây."}
+  },
+  "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json": {
+    "com.nightvibes33.noisland": {"en":"Turns off Dynamic Island Live Activities and expanding pop-ups until the next respring.","vi":"Tắt Live Activities và bảng bật lên của Dynamic Island cho đến lần respring tiếp theo."},
+    "com.nightvibes33.notodayview": {"en":"Disables the swipe from the first Home Screen page to Today View.","vi":"Tắt thao tác vuốt từ trang đầu màn hình chính sang Chế độ xem Hôm nay."},
+    "com.nightvibes33.appdata": {"en":"Adds a Liquid Glass panel for app info, storage, and permission management.","vi":"Thêm bảng Liquid Glass để xem thông tin và quản lý dữ liệu, quyền của ứng dụng."},
+    "com.nightvibes33.cranelite": {"en":"Creates separate local data profiles that you can switch from an app icon.","vi":"Tạo các hồ sơ dữ liệu riêng và cho phép chuyển hồ sơ từ biểu tượng ứng dụng."},
+    "com.nightvibes33.duo27": {"en":"Customizes battery percentage, charging indicators, and signal dots with animated colors.","vi":"Tùy chỉnh phần trăm pin, báo sạc và chấm sóng với hiệu ứng màu chuyển động."}
+  },
+  "https://xnucade.github.io/springboard-accents/": {
+    "springboardaccents.badgetint": {"en":"Recolors app notification badges on the Home Screen.","vi":"Đổi màu nền của huy hiệu thông báo trên màn hình chính."},
+    "springboardaccents.lowbatteryclock": {"en":"Shows the status-bar clock in amber when the battery is low.","vi":"Đồng hồ trên thanh trạng thái chuyển vàng hổ phách khi pin yếu."},
+    "springboardaccents.quietbar": {"en":"Makes the cellular and Wi-Fi indicators less prominent.","vi":"Làm mờ biểu tượng sóng di động và Wi-Fi."}
+  },
+  "https://jinsb.mommy.wiki/": {
+    "com.skylo.atrialite": {"en":"Customizes the Home Screen grid, icon sizes, margins, Dock, and labels.","vi":"Tùy chỉnh lưới, kích thước biểu tượng, lề, Dock và nhãn trên màn hình chính."},
+    "com.skylo.batterybuddy": {"en":"Adds a face to the battery icon that changes with charge level.","vi":"Thêm khuôn mặt vào biểu tượng pin và đổi biểu cảm theo mức pin."},
+    "com.skylo.lunajin": {"en":"Adds a compact Lock Screen clock with date, battery, and custom text.","vi":"Thêm đồng hồ gọn trên màn hình khóa cùng ngày, mức pin và chữ tùy chọn."},
+    "com.skylo.sproutling": {"en":"Adds a tiny animated pet to your Home Screen and supports custom Shimeji packs.","vi":"Thêm thú cưng chuyển động trên màn hình chính và hỗ trợ bộ Shimeji tùy chọn."}
+  },
+  "https://raze-ux.github.io/dynamic/": {
+    "com.local.islandbreath": {"en":"Animates topographic contour lines inside Dynamic Island.","vi":"Tạo hiệu ứng đường đồng mức chuyển động trong Dynamic Island."}
+  },
+  "https://jond-ie.github.io/jinsb-repo/": {
+    "com.johndie.appdata": {"en":"View app info, change its badge, or clear caches from the app icon.","vi":"Xem thông tin, đổi huy hiệu hoặc xóa bộ nhớ đệm ngay từ biểu tượng ứng dụng."},
+    "com.johndie.bounceit": {"en":"Adds an adjustable bounce when apps open or close.","vi":"Thêm hiệu ứng nảy có thể chỉnh khi mở hoặc đóng ứng dụng."},
+    "com.johndie.cleanlock": {"en":"Lets you hide Lock Screen buttons, the clock, date, or status bar separately.","vi":"Cho phép ẩn riêng từng nút, đồng hồ, ngày hoặc thanh trạng thái trên màn hình khóa."},
+    "com.johndie.edgelauncher": {"en":"Launches apps from a pull-out handle at the screen edge.","vi":"Mở ứng dụng qua tay nắm kéo ra từ cạnh màn hình."},
+    "com.johndie.faceskip": {"en":"Opens the Home Screen after Face ID without a swipe up.","vi":"Vào màn hình chính sau khi xác thực Face ID mà không cần vuốt lên."},
+    "com.johndie.floatingdock": {"en":"Adds an iPad-style Home Screen Dock with recent apps and App Library.","vi":"Thêm Dock kiểu iPad trên màn hình chính, có ứng dụng gần đây và Thư viện ứng dụng."},
+    "com.johndie.iconshapes": {"en":"Changes app icons to circles, teardrops, and other shapes.","vi":"Đổi biểu tượng ứng dụng sang hình tròn, giọt nước và các hình khác."},
+    "com.johndie.noapplibrary": {"en":"Removes App Library from the end of the Home Screen.","vi":"Bỏ Thư viện ứng dụng ở cuối màn hình chính."},
+    "com.johndie.nocameraswipe": {"en":"Disables the swipe to open Camera while keeping the Lock Screen camera button.","vi":"Tắt cử chỉ vuốt mở Camera và giữ nút Camera trên màn hình khóa."},
+    "com.johndie.nodockbackground": {"en":"Removes the glass background behind Dock icons.","vi":"Bỏ nền kính phía sau các biểu tượng trong Dock."},
+    "com.johndie.nohomebar": {"en":"Hides the home indicator while keeping swipe-up gestures.","vi":"Ẩn thanh Home và vẫn giữ cử chỉ vuốt lên."},
+    "com.johndie.pulloverpro": {"en":"Opens a second app over the current one from a pull-out handle.","vi":"Mở ứng dụng thứ hai đè lên ứng dụng đang dùng qua tay nắm kéo ra."},
+    "com.johndie.taptolock": {"en":"Double-tap an empty area of the Home Screen to lock the phone.","vi":"Chạm đúp vào vùng trống trên màn hình chính để khóa máy."},
+    "com.johndie.triggrlite": {"en":"Assigns actions to single, double, or long presses of hardware buttons.","vi":"Gán hành động cho thao tác bấm một lần, hai lần hoặc nhấn giữ các nút vật lý."},
+    "com.johndie.dotbadges": {"en":"Replaces notification badge numbers with colored dots.","vi":"Thay số trên huy hiệu thông báo bằng chấm màu."}
+  },
+  "https://repo.ya-ebal.mom/": {
+    "local.animspeed": {"en":"Adjusts the speed of system animations for apps, folders, banners, and unlocking.","vi":"Chỉnh tốc độ hiệu ứng hệ thống khi mở ứng dụng, thư mục, thông báo và mở khóa."},
+    "local.classichomebar": {"en":"Keeps the home indicator visible in apps like on iOS 18.","vi":"Giữ thanh Home hiển thị trong ứng dụng giống iOS 18."},
+    "local.flexclock": {"en":"Styles the Lock Screen clock with illustrated or animated digits.","vi":"Đổi chữ số đồng hồ màn hình khóa sang kiểu hình minh họa hoặc hoạt ảnh."},
+    "local.glassisland": {"en":"Gives the compact and expanded Dynamic Island a clear Liquid Glass look.","vi":"Tạo giao diện Liquid Glass trong suốt cho Dynamic Island khi thu gọn và mở rộng."},
+    "local.gravity": {"en":"Makes Home Screen icons fall and bounce when you shake or tilt the phone.","vi":"Làm biểu tượng màn hình chính rơi và nảy khi lắc hoặc nghiêng máy."},
+    "local.iconshapes": {"en":"Applies shapes such as circles, hearts, and stars to app icons across iOS.","vi":"Đổi hình biểu tượng ứng dụng thành tròn, trái tim, ngôi sao và các kiểu khác trên iOS."},
+    "local.islandglow": {"en":"Adds a colored glow around Dynamic Island while it is active.","vi":"Tạo quầng sáng màu quanh Dynamic Island khi đang hoạt động."},
+    "local.lineageqs": {"en":"Replaces Control Center with Android-style quick settings and editable tiles.","vi":"Thay Trung tâm điều khiển bằng bảng cài đặt nhanh kiểu Android, có thể sửa các ô."},
+    "local.lockscreen15": {"en":"Restores the iOS 15 Lock Screen layout with its thin clock and larger lock icon.","vi":"Khôi phục bố cục màn hình khóa iOS 15 với đồng hồ nét mảnh và ổ khóa lớn."},
+    "local.snowrain": {"en":"Adds configurable snow and rain effects to the Home and Lock Screens.","vi":"Thêm hiệu ứng tuyết và mưa tùy chỉnh cho màn hình chính và màn hình khóa."},
+    "local.statuscolors": {"en":"Sets individual colors for the clock and status bar indicators.","vi":"Đổi màu riêng cho đồng hồ và từng chỉ báo trên thanh trạng thái."},
+    "local.ipaddock": {"en":"Enables the floating iPad Dock with recent apps and App Library.","vi":"Bật Dock nổi kiểu iPad cùng ứng dụng gần đây và Thư viện ứng dụng."},
+    "me.meowfox.noglass": {"en":"Reverts the Liquid Glass appearance.","vi":"Hoàn nguyên giao diện Liquid Glass."}
+  },
+  "https://repo.rin.pink/jinsb/": {
+    "pink.rin.batterygif": {"en":"Shows an animated GIF on the battery icon beside Dynamic Island.","vi":"Hiển thị ảnh GIF động trên biểu tượng pin cạnh Dynamic Island."}
+  },
+  "https://jinsb.killed.wtf/": {
+    "gravity": {"en":"Makes Home Screen icons respond to tilt and shake with gravity effects.","vi":"Tạo hiệu ứng trọng lực cho biểu tượng màn hình chính khi nghiêng hoặc lắc máy."},
+    "reynard-default": {"en":"Forwards web links to a chosen browser using its app link format.","vi":"Chuyển liên kết web sang trình duyệt đã chọn qua định dạng liên kết của ứng dụng."},
+    "com.jinsb.carrieroverride": {"en":"Changes the displayed carrier names for the primary and secondary SIMs.","vi":"Đổi tên nhà mạng hiển thị cho SIM chính và SIM phụ."}
+  },
+  "https://jayybg.github.io/jinsb-cooltweaks/": {
+    "com.jxyytf.axon27": {"en":"Groups Lock Screen notifications by app, with tap-to-filter icons under the clock.","vi":"Nhóm thông báo theo ứng dụng và cho phép lọc bằng biểu tượng dưới đồng hồ màn hình khóa."},
+    "com.jxyytf.barmoji": {"en":"Adds a tappable emoji row below the keyboard.","vi":"Thêm hàng emoji có thể chạm để nhập bên dưới bàn phím."},
+    "com.jxyytf.carriername": {"en":"Replaces the carrier name on the Lock Screen and Control Center with custom text.","vi":"Thay tên nhà mạng trên màn hình khóa và Trung tâm điều khiển bằng chữ tùy chọn."},
+    "com.jxyytf.edgeglow": {"en":"Lights up the screen edges for notifications, charging, low battery, or new tracks.","vi":"Làm sáng viền màn hình khi có thông báo, đang sạc, pin yếu hoặc đổi bài nhạc."},
+    "com.jxyytf.iconchanger": {"en":"Uses a photo of your choice as an app icon.","vi":"Dùng ảnh tùy chọn làm biểu tượng ứng dụng."},
+    "com.jxyytf.lagoon": {"en":"Shows color-matched Liquid Glass notifications that expand from Dynamic Island.","vi":"Hiển thị thông báo Liquid Glass theo màu ứng dụng, mở rộng từ Dynamic Island."},
+    "com.jxyytf.lastlook": {"en":"Shows the time and missed notification icons on a black screen after locking.","vi":"Hiện giờ và biểu tượng ứng dụng có thông báo bị lỡ trên nền đen sau khi khóa máy."},
+    "com.jxyytf.locationtoggle": {"en":"Toggles Location Services directly from Control Center.","vi":"Bật hoặc tắt Dịch vụ định vị ngay trong Trung tâm điều khiển."},
+    "com.34306.lockhtml": {"en":"Displays a live webpage or HTML animation behind the Lock Screen clock.","vi":"Hiển thị trang web trực tiếp hoặc hoạt ảnh HTML phía sau đồng hồ màn hình khóa."},
+    "com.jxyytf.shortlook": {"en":"Shows large, Apple Watch-style notification previews on the Lock Screen.","vi":"Hiện bản xem trước thông báo cỡ lớn kiểu Apple Watch trên màn hình khóa."},
+    "com.jxyytf.slidetounlock": {"en":"Restores the classic slide-to-unlock control with customizable text and colors.","vi":"Khôi phục thanh trượt mở khóa cổ điển với chữ và màu tùy chỉnh."},
+    "com.34306.videolockscreen": {"en":"Loops a video behind the Lock Screen interface.","vi":"Phát lặp video phía sau giao diện màn hình khóa."},
+    "com.jxyytf.volumebar": {"en":"Customizes the color, shape, and side of the iOS volume bar.","vi":"Tùy chỉnh màu, hình dạng và vị trí trái hoặc phải của thanh âm lượng iOS."},
+    "com.jxyytf.zeppelin": {"en":"Adds text or emoji by the clock and restyles the status bar and signal bars.","vi":"Thêm chữ hoặc emoji cạnh đồng hồ, đổi kiểu thanh trạng thái và vạch sóng."}
+  },
+  "https://damiienl.github.io/YV5B0Repo/": {
+    "fr.yv5b0.badges": {"en":"Matches each notification badge to its app color or uses one shared color.","vi":"Đổi màu huy hiệu theo từng ứng dụng hoặc dùng chung một màu."},
+    "fr.yv5b0.barrebatterie": {"en":"Uses the home indicator as an always-visible battery level bar.","vi":"Biến thanh Home luôn hiển thị thành thanh báo mức pin."},
+    "com.yv5b0.bonneannee": {"en":"Displays a New Year banner and a burst of confetti.","vi":"Hiện banner chúc mừng năm mới và hiệu ứng pháo giấy."},
+    "fr.yv5b0.toutfermer": {"en":"Adds a button to close every app from the App Switcher.","vi":"Thêm nút đóng tất cả ứng dụng trong trình chuyển ứng dụng."},
+    "com.yv5b0.colorbattery": {"en":"Colors the status bar battery icon based on the charge level.","vi":"Đổi màu biểu tượng pin trên thanh trạng thái theo mức pin."},
+    "com.yv5b0.dockbounce": {"en":"Makes Dock apps bounce when they get a new notification badge.","vi":"Làm ứng dụng trong Dock nảy lên khi có huy hiệu thông báo mới."},
+    "fr.perso.heuredate": {"en":"Displays the date under the status bar clock in 17 languages.","vi":"Hiện ngày dưới đồng hồ thanh trạng thái bằng 17 ngôn ngữ."},
+    "fr.yv5b0.hidebar": {"en":"Hides the home indicator on selected screens while keeping swipe gestures.","vi":"Ẩn thanh Home trên các màn hình đã chọn và vẫn giữ cử chỉ vuốt."},
+    "com.yv5b0.hidewidgy": {"en":"Hides the label below Widgy widgets.","vi":"Ẩn tên bên dưới tiện ích Widgy."},
+    "fr.perso.horloge": {"en":"Shows date, time, and battery on the Lock Screen in 17 languages.","vi":"Hiển thị ngày, giờ và pin trên màn hình khóa bằng 17 ngôn ngữ."},
+    "com.yv5b0.ipaddock": {"en":"Adds the iPad-style Dock and recent apps to iPhone.","vi":"Thêm Dock kiểu iPad và ứng dụng gần đây trên iPhone."},
+    "com.yv5b0.labelbadge": {"en":"Shows notifications as colored labels, bars, or dots below app icons.","vi":"Hiện thông báo dưới biểu tượng ứng dụng dưới dạng nhãn, thanh hoặc chấm màu."},
+    "com.yv5b0.minibar": {"en":"Makes the home indicator shorter and thinner.","vi":"Làm thanh Home ngắn và mỏng hơn."},
+    "com.yv5b0.weatherlock": {"en":"Adds a configurable time, weather, battery, and moon display to the Lock or Home Screen.","vi":"Thêm bảng giờ, thời tiết, pin và mặt trăng có thể tùy chỉnh trên màn hình khóa hoặc màn hình chính."}
+  },
+  "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json": {
+    "com.cla33ic.camerabutton": {"en":"Assigns actions such as flashlight, app launch, or shortcuts to Camera Control presses.","vi":"Gán thao tác bật đèn pin, mở ứng dụng hoặc chạy phím tắt cho nút Camera Control."},
+    "com.cla33ic.dockplus": {"en":"Adds a transparent Dock with up to eight icons and optional Home Screen cleanup.","vi":"Thêm Dock trong suốt chứa tối đa 8 biểu tượng và tùy chọn ẩn bớt chi tiết trên màn hình chính."},
+    "com.cla33ic.lockicon": {"en":"Moves and styles the Face ID lock icon, including animated Dynamic Island designs.","vi":"Đổi vị trí và kiểu ổ khóa Face ID, có mẫu chuyển động trong Dynamic Island."},
+    "com.cla33ic.locklyrics": {"en":"Shows synchronized song lyrics on the Lock Screen or in full screen.","vi":"Hiển thị lời bài hát khớp với nhạc trên màn hình khóa hoặc toàn màn hình."}
+  },
+  "https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json": {
+    "com.bs.activador": {"en":"Assigns actions to buttons, Home Screen gestures, the status bar, and system events.","vi":"Gán hành động cho nút, cử chỉ màn hình chính, thanh trạng thái và sự kiện hệ thống."},
+    "com.bs.appdatapanel": {"en":"Opens an app info and maintenance panel when you swipe up on its icon.","vi":"Vuốt lên trên biểu tượng để mở bảng thông tin và quản lý ứng dụng."},
+    "com.bs.atajosensilencio": {"en":"Hides the banner shown when a Shortcuts automation runs.","vi":"Ẩn banner hiện khi tác vụ tự động của Phím tắt chạy."},
+    "com.bs.keyboard": {"en":"Adds a keyboard toolbar for editing, clipboard actions, and cursor control.","vi":"Thêm thanh công cụ chỉnh sửa, sao chép, dán và điều khiển con trỏ trên bàn phím."},
+    "com.bs.touch": {"en":"Shows touch indicators while recording the screen.","vi":"Hiện dấu chạm khi quay màn hình."},
+    "com.bs.capturasilenciosa": {"en":"Mutes the screenshot sound even outside Silent Mode.","vi":"Tắt âm thanh chụp màn hình kể cả khi máy không ở chế độ im lặng."},
+    "com.bs.ccrapido": {"en":"Closes Control Center after you select a Wi-Fi network from its expanded list.","vi":"Tự đóng Trung tâm điều khiển sau khi chọn một mạng Wi-Fi trong danh sách mở rộng."},
+    "com.bs.cerrartodo": {"en":"Closes all apps when you drag a card down in the App Switcher.","vi":"Kéo một thẻ xuống trong trình chuyển ứng dụng để đóng tất cả ứng dụng."},
+    "com.bs.scrollauto": {"en":"Adds a floating button that starts or stops automatic scrolling.","vi":"Thêm nút nổi để bật hoặc dừng cuộn tự động."}
+  },
+  "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json": {
+    "vn.solo.home.cards": {"en":"Adds synchronized RGB effects with 12 palettes and keeps the vertical Dock.","vi":"Thêm hiệu ứng RGB đồng bộ với 12 bảng màu và giữ Dock dọc."}
+  },
+  "https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/": {
+    "com.adnan120hz.ccblurrestore": {"en":"Restores dark translucent Control Center tiles after Solarium is disabled.","vi":"Khôi phục các ô nền tối trong mờ trong Trung tâm điều khiển sau khi tắt Solarium."},
+    "com.adnan120hz.dockfrosted": {"en":"Adds dark frosted backgrounds to the Dock and Home Screen search pill.","vi":"Tạo nền kính mờ tối cho Dock và nút Tìm kiếm trên màn hình chính."},
+    "com.adnan120hz.applibraryfrosted": {"en":"Adds dark frosted backgrounds to App Library search and category cards.","vi":"Tạo nền kính mờ tối cho ô tìm kiếm và các nhóm trong Thư viện ứng dụng."}
+  },
+  "https://raw.githubusercontent.com/thinhdao-tweaks/jinsb/main/repo.json": {
+    "vn.thinh.huyhieumau": {"en":"Colors notification badge backgrounds to match each app.","vi":"Đổi màu nền huy hiệu thông báo theo từng ứng dụng."},
+    "vn.thinh.0xclip": {"en":"Keeps clipboard history for text, links, and images, with quick paste from the keyboard.","vi":"Lưu lịch sử văn bản, liên kết và ảnh đã sao chép, cho phép dán nhanh từ bàn phím."},
+    "vn.thinh.ngayamduong": {"en":"Shows the lunar date below the status bar clock and works offline.","vi":"Hiển thị ngày âm lịch dưới đồng hồ thanh trạng thái và hoạt động ngoại tuyến."}
+  },
+  "https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/": {
+    "com.afnas.badgehider": {"en":"Styles notification badges with Liquid Glass, colors, or a pop animation.","vi":"Đổi huy hiệu thông báo sang Liquid Glass, màu tùy chọn hoặc hiệu ứng bật nảy."}
+  },
+  "https://raw.githubusercontent.com/elixss/jinsb-source/main/public": {
+    "io.github.elixss.cameraclick": {"en":"Assigns actions to one, two, or three presses of Camera Control.","vi":"Gán hành động cho thao tác bấm nút Camera Control một, hai hoặc ba lần."},
+    "io.github.elixss.duoleft": {"en":"Moves controls to the left for left-handed use when the iPhone Duo is closed.","vi":"Chuyển các điều khiển sang trái để thuận tay trái khi iPhone Duo gập lại."},
+    "io.github.elixss.smoothenabler": {"en":"Requests 120 Hz in supported apps while content is moving.","vi":"Yêu cầu tần số quét 120 Hz trong ứng dụng hỗ trợ khi nội dung chuyển động."}
+  },
+  "https://dangdi.dev/jinsb/": {
+    "com.yangjiii.island": {"en":"Shows notifications in Dynamic Island and lets you tap to open them.","vi":"Hiển thị thông báo ngay trong Dynamic Island. Chạm để mở thông báo."}
+  },
+  "https://raw.githubusercontent.com/xandergreer/jinsb-source/main/repo.json": {
+    "com.xandergreer.camremap": {"en":"Remaps Camera Control on iPhone 16 or 17 to a chosen action.","vi":"Đổi thao tác của nút Camera Control trên iPhone 16 hoặc 17 sang hành động tùy chọn."},
+    "com.xandergreer.lockhtmltouch": {"en":"Makes pages displayed by LockHTML Reborn respond to touch on the Lock Screen.","vi":"Cho phép chạm tương tác với trang do LockHTML Reborn hiển thị trên màn hình khóa."}
+  },
+  "https://raw.githubusercontent.com/Mr-P0tat00/jinsb-duobar/main/repo.json": {
+    "com.34306.duobar": {"en":"Groups battery, Wi-Fi, and cellular indicators in a circular status-bar layout.","vi":"Gom chỉ báo pin, Wi-Fi và sóng di động thành cụm tròn trên thanh trạng thái."},
+    "com.mrp0tat00.cask3.discord": {"en":"Adds nine 120 Hz scrolling animation styles in Discord.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong Discord."},
+    "com.mrp0tat00.cask3.facebook": {"en":"Adds nine 120 Hz scrolling animation styles in Facebook.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong Facebook."},
+    "com.mrp0tat00.cask3.instagram": {"en":"Adds nine 120 Hz scrolling animation styles in Instagram.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong Instagram."},
+    "com.mrp0tat00.cask3.reddit": {"en":"Adds nine 120 Hz scrolling animation styles in Reddit.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong Reddit."},
+    "com.mrp0tat00.cask3.spotify": {"en":"Adds nine 120 Hz scrolling animation styles in Spotify.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong Spotify."},
+    "com.mrp0tat00.cask3.telegram": {"en":"Adds nine 120 Hz scrolling animation styles in Telegram.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong Telegram."},
+    "com.mrp0tat00.cask3.tiktok": {"en":"Adds nine 120 Hz scrolling animation styles in TikTok.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong TikTok."},
+    "com.mrp0tat00.cask3.whatsapp": {"en":"Adds nine 120 Hz scrolling animation styles in WhatsApp.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong WhatsApp."},
+    "com.mrp0tat00.cask3.x": {"en":"Adds nine 120 Hz scrolling animation styles in X.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong X."},
+    "com.mrp0tat00.cask3.youtube": {"en":"Adds nine 120 Hz scrolling animation styles in YouTube.","vi":"Thêm chín kiểu hiệu ứng cuộn 120 Hz trong YouTube."},
+    "com.mrp0tat00.gravitylite": {"en":"Makes Home Screen icons fall, bounce, and slide when you tilt the phone.","vi":"Làm biểu tượng màn hình chính rơi, nảy và trượt khi nghiêng máy."},
+    "com.mrp0tat00.iconradius": {"en":"Adjusts app icon corner radius and adds optional borders.","vi":"Chỉnh độ bo góc của biểu tượng ứng dụng và cho phép thêm viền."},
+    "com.mrp0tat00.latchkey": {"en":"Changes the position, size, and color of the Face ID lock icon.","vi":"Đổi vị trí, kích thước và màu của ổ khóa Face ID."},
+    "com.mrp0tat00.timemover": {"en":"Moves and resizes the clock on the Lock Screen.","vi":"Di chuyển và đổi kích thước đồng hồ trên màn hình khóa."}
+  },
+  "https://licht.dev/jinsb/": {
+    "dev.licht.glassisland": {"en":"Gives expanded Dynamic Island controls a glass background and leaves the compact Island black.","vi":"Đổi nền các điều khiển khi mở rộng Dynamic Island thành kính và giữ nền đen khi thu gọn."},
+    "dev.licht.noface": {"en":"Keeps your swipe to unlock pending while iOS confirms Apple Watch unlock.","vi":"Giữ thao tác vuốt mở khóa trong lúc iOS xác nhận mở khóa bằng Apple Watch."}
+  },
+  "https://raw.githubusercontent.com/santhosh-D-subramani/Tamil-numerals/main/repo.json": {
+    "in.santhosh.tamilglobal": {"en":"Uses traditional Tamil numerals across SpringBoard, including the status bar and Control Center.","vi":"Dùng chữ số Tamil truyền thống trong SpringBoard, gồm thanh trạng thái và Trung tâm điều khiển."},
+    "in.santhosh.tamillockclock": {"en":"Shows traditional Tamil numerals on the Lock Screen clock, with adjustable size and position.","vi":"Hiện chữ số Tamil truyền thống trên đồng hồ màn hình khóa, có thể chỉnh cỡ và vị trí."}
+  },
+  "https://arsh3344.github.io/TrollSpeed-Jinsb-Source/": {
+    "ch.xxtou.trollspeed.jinsb": {"en":"Adds a floating network speed display in SpringBoard.","vi":"Hiện tốc độ mạng trong bảng nổi trên SpringBoard."}
+  },
+  "https://thuanh8631-max.github.io/ChatHeads/": {
+    "com.tweakhay.chatheads": {"en":"Launches apps in resizable floating windows from an on-screen bubble.","vi":"Mở ứng dụng trong cửa sổ nổi có thể đổi kích thước qua bong bóng trên màn hình."}
+  }
+}

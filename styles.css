@@ -128,6 +128,8 @@ h2 { margin: 0; font-size: clamp(28px, 4vw, 43px); letter-spacing: -0.06em; line
 .tweak-results h3 { margin: 0 0 6px; font-size: 15px; }
 .tweak-result-list { max-block-size: min(340px, 52vh); overflow-y: auto; list-style: none; margin: 0; padding: 0 5px 0 0; }
 .tweak-result { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 3px 12px; padding: 7px 3px; border-top: 1px solid var(--border); }
+.tweak-result-info { flex: 1 1 21rem; min-inline-size: 0; }
+.tweak-result-info .tweak-note { margin-block: 2px 3px; }
 .tweak-result-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 9px; min-inline-size: 0; overflow-wrap: anywhere; font-size: 14px; }
 .tweak-result-version { color: var(--muted); font: 12px var(--mono); }
 .tweak-result-title time { color: var(--muted); font-size: 11px; }
@@ -194,7 +196,7 @@ h2 { margin: 0; font-size: clamp(28px, 4vw, 43px); letter-spacing: -0.06em; line
 .tweak-name { flex: 1 1 55%; min-width: 0; overflow-wrap: anywhere; font-size: 14px; }
 .tweak-meta { color: var(--muted); font: 11px/1.5 var(--mono); overflow-wrap: anywhere; }
 .tweak-byline { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
-.tweak-note { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.tweak-note { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
 .manifest-link { display: inline-flex; align-items: center; min-height: 40px; color: var(--accent); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
 .empty { padding: 24px; border: 1px dashed var(--border); border-radius: 12px; color: var(--muted); }
 .notification { position: fixed; z-index: 2; inset: auto 16px 20px auto; max-width: calc(100% - 32px); padding: 13px 17px; border-radius: 10px; background: var(--accent); color: #172514; font-weight: 750; box-shadow: 0 6px 30px #0008; opacity: 0; pointer-events: none; }
