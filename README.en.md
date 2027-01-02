@@ -1,8 +1,8 @@
 # Jinsb tweak sources
 
-[Tiếng Việt](README.md) · **English** · [Open the website](https://wuaan204.github.io/jinsb-sources/)
+[Tiếng Việt](README.md) · **English** · [Open the website](https://wuaan204.github.io/jinsb-sources/) · [Support on Ko-fi](https://ko-fi.com/anhquan204)
 
-A collection of 26 tweak sources for jinsb.
+A collection of 28 tweak sources for jinsb.
 
 Select a source name to open its link. To copy a URL, use the **Copy** button in the top-right corner of its box. On desktop, hover over the box to reveal the button.
 
@@ -80,10 +80,10 @@ https://jinsb.killed.wtf/
 https://jayybg.github.io/jinsb-cooltweaks/
 ```
 
-### [DamiienL · YV5B0Repo](https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json)
+### [DamiienL · YV5B0Repo](https://damiienl.github.io/YV5B0Repo/)
 
 ```text
-https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json
+https://damiienl.github.io/YV5B0Repo/
 ```
 
 ### [cla33ic · jinsb-tweaks](https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json)
@@ -92,10 +92,10 @@ https://raw.githubusercontent.com/DamiienL/YV5B0Repo/main/repo.json
 https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json
 ```
 
-### [bernardojsm89 · jinsb-tweaks](https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main)
+### [bernardojsm89 · jinsb-tweaks](https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json)
 
 ```text
-https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main
+https://raw.githubusercontent.com/bernardojsm89/jinsb-tweaks/main/repo.json
 ```
 
 ### [Samae Themes · Solo](https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json)
@@ -110,10 +110,10 @@ https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Sol
 https://raw.githubusercontent.com/adnan120hz/jinsb-cc-fix/cc4f0b27231f04886919cad5a9782dac6d816384/public/
 ```
 
-### [daokethinh-tech · jinsb-thinh](https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json)
+### [Thinh Dao · jinsb](https://raw.githubusercontent.com/thinhdao-tweaks/jinsb/main/repo.json)
 
 ```text
-https://raw.githubusercontent.com/daokethinh-tech/jinsb-thinh/main/repo.json
+https://raw.githubusercontent.com/thinhdao-tweaks/jinsb/main/repo.json
 ```
 
 ### [Afnas-shan · jinsb-source](https://raw.githubusercontent.com/Afnas-shan/jinsb-source/main/)
@@ -162,4 +162,16 @@ https://licht.dev/jinsb/
 
 ```text
 https://raw.githubusercontent.com/santhosh-D-subramani/Tamil-numerals/main/repo.json
+```
+
+### [arsh3344 · TrollSpeed](https://arsh3344.github.io/TrollSpeed-Jinsb-Source/)
+
+```text
+https://arsh3344.github.io/TrollSpeed-Jinsb-Source/
+```
+
+### [thuanh8631-max · ChatHeads](https://thuanh8631-max.github.io/ChatHeads/)
+
+```text
+https://thuanh8631-max.github.io/ChatHeads/
 ```

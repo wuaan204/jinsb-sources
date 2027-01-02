@@ -82,8 +82,11 @@ button:disabled { cursor: default; }
 h1 { margin: 0; font-size: clamp(46px, 5.5vw, 76px); line-height: 1.02; letter-spacing: -0.067em; font-weight: 820; }
 h1 em { color: var(--accent); font-style: normal; }
 .hero-copy p { margin-block: 16px 18px; color: var(--muted); font-size: 16px; line-height: 1.5; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 9px; }
 .hero-link { display: inline-flex; gap: 18px; align-items: center; min-height: 45px; padding: 0 16px; border-radius: 8px; background: var(--accent); color: #172514; font-weight: 750; }
 .hero-link:hover { background: #daffc0; }
+.hero-donate { border: 1px solid #557262; background: var(--panel); color: var(--text); }
+.hero-donate:hover { border-color: var(--accent); background: var(--panel-raised); color: var(--accent); }
 .hero-art { min-block-size: 280px; align-self: stretch; position: relative; display: grid; place-items: center; }
 .orbit { position: absolute; border: 1px solid #91d6a63d; border-radius: 50%; width: var(--size); aspect-ratio: 1; }
 .orbit-one { --size: min(87%, 296px); }
