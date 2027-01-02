@@ -1,5 +1,45 @@
 [
   {
+    "source": "https://raw.githubusercontent.com/Alaaaya/jinsb/add-dockmotion/hosted-source-alaa15/repo.json",
+    "name": "SnapperLite",
+    "id": "com.alaaya.snapperlite",
+    "previousVersion": null,
+    "version": "2.1.1",
+    "observedAt": "2027-01-02T07:11:08.116Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/NightVibes33/jinsb/main/public/repo.json",
+    "name": "Duo27",
+    "id": "com.nightvibes33.duo27",
+    "previousVersion": "1.0.5",
+    "version": "1.0.10",
+    "observedAt": "2027-01-02T07:11:08.116Z"
+  },
+  {
+    "source": "https://jinsb.mommy.wiki/",
+    "name": "Lunajin",
+    "id": "com.skylo.lunajin",
+    "previousVersion": "0.2",
+    "version": "0.3",
+    "observedAt": "2027-01-02T07:11:08.116Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json",
+    "name": "DockPlus",
+    "id": "com.cla33ic.dockplus",
+    "previousVersion": "1.1",
+    "version": "1.2",
+    "observedAt": "2027-01-02T07:11:08.116Z"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/vclbeanh-hash/Samae-Themes/refs/heads/main/Solo/repo.json",
+    "name": "Solo Việt • Duo",
+    "id": "vn.solo.home.cards",
+    "previousVersion": "0.3.10",
+    "version": "0.4.1",
+    "observedAt": "2027-01-02T07:11:08.116Z"
+  },
+  {
     "source": "https://raw.githubusercontent.com/cla33ic/jinsb-tweaks/main/public/repo.json",
     "name": "LockLyrics",
     "previousVersion": "1.0.1",
@@ -802,41 +842,6 @@
     "name": "Icon Changer",
     "previousVersion": null,
     "version": "1.0",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
-    "name": "Lagoon",
-    "previousVersion": null,
-    "version": "1.1",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
-    "name": "LastLook Reborn",
-    "previousVersion": null,
-    "version": "1.0",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
-    "name": "Location Toggle",
-    "previousVersion": null,
-    "version": "1.0",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
-    "name": "ShortLook Reborn",
-    "previousVersion": null,
-    "version": "1.2",
-    "observedAt": "2027-01-01T23:17:17.000Z"
-  },
-  {
-    "source": "https://jayybg.github.io/jinsb-cooltweaks/",
-    "name": "Slide to Unlock",
-    "previousVersion": null,
-    "version": "1.1",
     "observedAt": "2027-01-01T23:17:17.000Z"
   }
 ]
